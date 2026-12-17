@@ -1,3 +1,43 @@
 {
- "versoes": []
+ "versoes": [
+  {
+   "versao": "1.0.1",
+   "data": "2026-12-17",
+   "titulo": "",
+   "novidades": [
+    "ganchos de abertura (1 a 3 blocos) agora já vêm acompanhados por padrão da transição de TV (TV Damage #4) e do efeito sonoro Riser metálico terminando certinho na passagem para o começo do vídeo; tudo fica editável na linha do tempo e no painel “Pacote padrão na passagem do gancho” (e só entra quando há gancho aplicado).",
+    "no Diretor dinâmico você pode escolher vídeos extras (até 8) no automático; onde a IA achar prova social (“muita gente usando…”), o app coloca o mural 3D atrás de você com esses vídeos. Sem vídeos extras, nada muda.",
+    "no Diagnóstico há o botão “Enviar relatório”: mostra exatamente o texto (sem seu nome, sem nomes de projetos e sem vídeos) e só envia se você clicar; depois avisa se aquele problema já foi corrigido em uma versão nova.",
+    "quem usa o Claude Code ganha, na instalação, uma skill opcional que ajuda a escrever o pedido de uma folha de estilo (só conversa, não mexe no app).",
+    "na criação de folha guiada há o botão “Deixar a IA me entrevistar”: a sua IA faz 3 a 5 perguntas sobre o que você quer e junta as respostas ao pedido, para a folha sair mais certeira.",
+    "instalador completo em um único arquivo: não precisa mais instalar Python, Node, FFmpeg nem outros programas."
+   ],
+   "correcoes": [
+    "no Diretor dinâmico, a tela dividida e você no canto não “abrem e fecham” mais quando o bloco passa por um corte do vídeo, e elementos automáticos comuns (títulos, cenas) não ficam mais por cima do bloco (ficam escondidos na linha do tempo, é só reexibir).",
+    "ao criar uma folha de estilo guiada, o link de vídeo de referência agora é de fato baixado e medido (cortes, ritmo, cores e quadros), a entrevista da IA pergunta sobre o estilo do vídeo que você quer (e não sobre criadores) e a folha avisa quais links foram lidos e quais não.",
+    "instalar uma versão nova por cima não troca mais as folhas de estilo que você editou.",
+    "animações que apareciam na lista mas não no vídeo nem na prévia (o arquivo era apagado pela limpeza automática durante a edição). A limpeza agora espera a edição terminar, e ao abrir um projeto o app refaz sozinho as animações que perderam o arquivo.",
+    "as folhas de estilo restantes (Elegante Rosé, Esmeralda, Champanhe, Azulado, Editorial e Vlog comercial) agora usam o robô de teste nos modelos e no kit, sem fotos pessoais.",
+    "ao criar uma folha de estilo guiada, o app gravava um texto-padrão sem avisar quando a IA não era chamada direito; agora a sua IA escreve a folha de verdade, revisa o próprio rascunho e o app confere o resultado.",
+    "vídeos HDR do iPhone (HLG/PQ) agora são convertidos para SDR BT.709 na prévia, no render e nos quadros congelados, para as cores ficarem iguais em qualquer tela ou player; as prévias antigas desses vídeos são atualizadas sozinhas ao abrir o app."
+   ],
+   "melhorias": [
+    "os pacotes de transições em vídeo (incluindo a TV Damage #4 usada na passagem dos ganchos) agora vão junto no instalador comercial.",
+    "as atualizações agora podem trazer modelos e sons novos sem mexer no que é seu: o que você criou ou editou fica, e o item novo entra com número no nome (ex.: modelo_2).",
+    "as peles visuais das folhas agora ficam em arquivos (pasta skins), e você pode criar as suas em estilos/skins sem perder nas atualizações.",
+    "o diagnóstico agora só mostra o que está faltando (sem tentar consertar o código sozinho); o app comercial não traz mais guias de programação.",
+    "a tela de conectar IA agora deixa claro que basta uma; o OpenCode é opcional.",
+    "as listas com só um item nas folhas Elegante Esmeralda, Moderno geométrico neon e Minimal Moldura de luz agora ficam do tamanho certinho do conteúdo, sem aquele retângulo grande vazio.",
+    "a faixa de notas olfativas volta a entrar só com 2 ou mais notas; quando você fala só uma nota de um perfume, entra a nova animação de Nota em destaque (foto do Fragrantica ou da biblioteca com efeito no estilo da folha), e a cor escolhida agora mescla em todas as folhas, inclusive as de cor própria, que também aceitam várias cores de referência.",
+    "na criação de folha de estilo guiada você agora pode escolher até 4 folhas de referência existentes para a nova folha se parecer com elas (sem copiar), e as respostas da entrevista da IA entram junto na revisão que deixa o prompt mais assertivo e na folha final.",
+    "os cartões “Me siga” já criados agora podem ser editados com o ✏ (nome, @ e foto) na tela inicial, no Configurar Edição Automática, no Me siga do editor e na criação guiada; tudo fica salvo no seu computador (prefs.json e biblioteca) e continua igual depois das atualizações do app."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.0.1/VIA_EDIT_codigo_1.0.1.zip",
+    "sha256": "c847682318eea82564f569214cfd0b450c6ae0d48b51e79ed1263e035c7300a4",
+    "tamanho": 7877931
+   }
+  }
+ ]
 }
