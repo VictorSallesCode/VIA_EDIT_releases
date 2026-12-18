@@ -1,25 +1,6 @@
 {
  "versoes": [
   {
-   "versao": "1.0.2",
-   "data": "2026-12-17",
-   "titulo": "",
-   "novidades": [
-    "em vídeos feitos pelo Diretor dinâmico, a aba Animações ganhou botões para refazer só um bloco (ou todos), voltar um bloco ao tela cheia e apagar tudo o que o Diretor dinâmico criou, sem mexer no resto do vídeo.",
-    "a biblioteca de perfumaria (frascos, notas/acordes e marcas/sensações) agora vem pronta em `biblioteca/perfumaria/` no aplicativo comercial, e futuras atualizações só adicionam imagens novas sem nunca sobrescrever ou apagar arquivos do usuário."
-   ],
-   "correcoes": [
-    "no Diretor dinâmico, a tela dividida e você no canto agora são animações da aba Animações (dá para editar texto, renderizar de novo e aplicar com a IA, como as outras) e não mais “vídeos” soltos pretos; a aba Imagens e vídeos deixa de ficar em branco nesses projetos."
-   ],
-   "melhorias": [],
-   "publicado": true,
-   "pacote": {
-    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.0.2/VIA_EDIT_codigo_1.0.2.zip",
-    "sha256": "ff66ebbbcf8b2d16c130de2b74855bc0b18c8fc16830a2ff0b2117ea4c21a6c9",
-    "tamanho": 88923168
-   }
-  },
-  {
    "versao": "1.0.1",
    "data": "2026-12-17",
    "titulo": "",
