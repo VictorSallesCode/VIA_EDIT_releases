@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.7.1",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "Fábrica de vídeos: dois planos feitos ao mesmo tempo não se sobrescrevem mais, e o app avisa se o texto do pedido mudou depois do plano (evita criar o vídeo do texto antigo)."
+   ],
+   "melhorias": [
+    "Fábrica de vídeos: depois de clicar em Criar vídeo, a tela é zerada (pedido, roteiro, plano e imagens) para o próximo vídeo pedir aprovação de novo; estilo, voz e formato ficam."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.1/VIA_EDIT_codigo_1.7.1.zip",
+    "sha256": "1295e29912a78f99c05ee7097b05c024d809c545daa469e96364077ebcdfbb7f",
+    "tamanho": 8162412
+   }
+  },
+  {
    "versao": "1.7.0",
    "data": "2026-12-20",
    "titulo": "",
