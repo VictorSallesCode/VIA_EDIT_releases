@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.7.2",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "o som de clique dos cartões “Me siga” voltou a tocar sempre no instante em que o cursor aperta SEGUIR — também nos cartões colocados à mão e nos criados pelo Automático — e acompanha o cartão quando ele é movido, redimensionado, duplicado, ocultado ou apagado."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.2/VIA_EDIT_codigo_1.7.2.zip",
+    "sha256": "1c7e697667176297c0145beb378e6cc3526602bf18d70341323aa330c45341c5",
+    "tamanho": 8163764
+   }
+  },
+  {
    "versao": "1.7.1",
    "data": "2026-12-20",
    "titulo": "",
