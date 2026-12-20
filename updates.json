@@ -1,6 +1,35 @@
 {
  "versoes": [
   {
+   "versao": "1.5.0",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [
+    "na Fábrica de vídeos narrados, agora você pode escolher entre \"Me conte o que quer\" (a IA especialista pesquisa o assunto, cria a história e mostra o plano visual cena a cena para aprovação antes de renderizar) ou \"Texto pronto\", escolher o especialista e o tempo máximo do vídeo, em um layout reorganizado em 2 colunas sem cortes.",
+    "na Fábrica de vídeos narrados, agora é possível enviar imagens ou personagens (até 4) para animar direto na cena ou usar como referência criativa, escolher o modo \"Prompt + roteiro guia\" (além de \"Me conte o que quer\" e \"Texto pronto\") e escolher se o estilo será seguido à risca, mesclado com o pedido/imagem ou livre.",
+    "na Fábrica de vídeos narrados, a IA agora entende folhas de quadros (sprite sheets) e sequências de imagens do mesmo personagem (até 8 imagens) para animar por quadros com lip-sync sincronizado com a fala (boca fechada nas pausas, boca aberta falando, piscadas e troca de expressões conforme cada frase)."
+   ],
+   "correcoes": [
+    "a janela da Fábrica de vídeos narrados agora tem rolagem vertical funcionando (corrigido o `overflow:hidden` herdado do tema), foi ampliada para ocupar melhor a tela sem cortar campos e rola automaticamente até o plano da história quando ele fica pronto."
+   ],
+   "melhorias": [
+    "a Fábrica de vídeos narrados agora abre em janela dentro do próprio aplicativo (sem abrir navegador externo) e ganhou seletor de IA executora (Claude, Antigravity/Gemini 4, Automático, Gemini CLI, GPT/Codex e OpenCode) com escolha de modelo sincronizada com o app.",
+    "no Modo aula, a folha de estilo e o estilo de animação são opcionais: dá para usar só um, os dois juntos ou nenhum.",
+    "a Fábrica de vídeos narrados agora salva automaticamente o rascunho atual (pedido/prompt, especialista, imagens enviadas, plano visual gerado, roteiro editado e configurações) para nunca perder o trabalho ao atualizar com F5 ou fechar a janela, com botão \"🧹 Limpar rascunho\" para começar um vídeo novo.",
+    "a trilha dos filmes da Fábrica agora usa instrumentos de gravação real (piano, harpa, marimba, vibrafone, violoncelos, violinos, flauta, ukulele), e as cenas do Modo aula sem estilo de animação também ganham efeitos sonoros.",
+    "Fábrica de vídeos: painel Refinar (escolha refinar o vídeo todo, só uma parte, só o som ou só a imagem, com atalhos), a IA estuda a imagem de referência (partes, cores, traço, o que pode se mover) antes de animar ou redesenhar, e os efeitos sonoros ficaram mais econômicos.",
+    "Fábrica de vídeos, modo \"redesenhar\": a imagem de referência vira um boneco novo em vetor (copiado do zero pelos contornos e cores reais, separado em partes: olhos, boca, cabelo, capuz) e a animação mexe nessas partes.",
+    "Fábrica de vídeos: caixa de busca na lista de estilos (ex.: digite \"anime\" e aparece o 80s Cel Anime).",
+    "o Ctrl+F (buscar no app) agora alcança também as janelas embutidas (Fábrica de vídeos e prévia das folhas), os campos de texto e as listas, e abre mesmo com o cursor dentro deles."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.5.0/VIA_EDIT_codigo_1.5.0.zip",
+    "sha256": "c520a4e0004dfdd5153e3c5bb434a32267b4cc71f649262c8ee96204b2d55391",
+    "tamanho": 8155727
+   }
+  },
+  {
    "versao": "1.4.1",
    "data": "2026-12-20",
    "titulo": "",
