@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.6.2",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "na Fábrica de vídeos, ao refinar um vídeo agora aparece o progresso (barra e porcentagem) no cartão e num aviso fixo na tela, inclusive o “Pronto!” ao terminar; o botão Refinar avisa enquanto abre e os erros aparecem na tela."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.6.2/VIA_EDIT_codigo_1.6.2.zip",
+    "sha256": "104bf49720a48ae095dc6be81dff47355b591471300a030db5c4f005b932e739",
+    "tamanho": 8159065
+   }
+  },
+  {
    "versao": "1.6.1",
    "data": "2026-12-20",
    "titulo": "",
