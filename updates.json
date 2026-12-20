@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.7.5",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "na Fábrica de vídeos, só existe um plano visual por vez: o botão “Organizar roteiro e plano visual” fica desabilitado enquanto o plano está sendo montado e vira “Cancelar plano” (também há “Cancelar” no cartão do plano); ao cancelar, o trabalho para de verdade e o botão libera para organizar um novo plano."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.5/VIA_EDIT_codigo_1.7.5.zip",
+    "sha256": "8d0afa15c4430eea12ec819ca962c8a99507fd3f9bf40f5cfe75295d23a139da",
+    "tamanho": 8167668
+   }
+  },
+  {
    "versao": "1.7.4",
    "data": "2026-12-20",
    "titulo": "",
