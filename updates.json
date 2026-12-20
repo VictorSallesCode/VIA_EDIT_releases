@@ -1,6 +1,26 @@
 {
  "versoes": [
   {
+   "versao": "1.4.0",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [
+    "Modo aula (aba Animações, depois de aprovar os cortes): a IA monta a aula inteira em animação no estilo escolhido (diretor dinâmico, tela dividida fixa ou você no cantinho), com os efeitos sonoros das animações, você numa janela quadrada com moldura na cor do estilo (ou recortado) e um \"especialista da área\" (matemática, perfumaria, arquitetura…) que pesquisa antes como a área pensa e quais fontes consultar.",
+    "na página inicial agora há o cartão 🎓 Modo aula (corta, você revisa, e então a aula vira animação) e o cartão 🏭 Fábrica de vídeos (filme animado a partir de texto ou áudio)."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "Brilho Karaokê dá um leve destaque (a letra cresce um pouquinho) enquanto está sendo pintada em ciano; Foco + Linha Neon agora abre a linha bem rápido, como um traço, e as pontinhas ficam menores e afastadas nas bordas.",
+    "no Modo aula, a janela quadrada com moldura mostra você ao vivo no player e dá para ajustar a câmera dentro dela (esquerda/direita, cima/baixo e zoom) pelas barras do bloco."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.4.0/VIA_EDIT_codigo_1.4.0.zip",
+    "sha256": "87067d5b0f8bd2450a2c408ae3b490f55130b56c85780d10d786883795fa554a",
+    "tamanho": 8128162
+   }
+  },
+  {
    "versao": "1.3.0",
    "data": "2026-12-20",
    "titulo": "",
