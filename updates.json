@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.6.0",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [
+    "na Fábrica de vídeos narrados, o painel \"Refinar este vídeo\" ganhou \"🎙️ Trocar só a voz\" (rápido, mantém a animação intacta), foram adicionadas novas vozes naturais em português, atalhos \"📁 Vídeos prontos\" / \"📁 Pasta\" para abrir a pasta dos vídeos no Explorer e regras explícitas de anatomia real para braços, pulsos e mãos."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.6.0/VIA_EDIT_codigo_1.6.0.zip",
+    "sha256": "cdf334f6512a14bee283dc3adc035b4efc71884327fa4a73c7c8ee97c74c6fe0",
+    "tamanho": 8157619
+   }
+  },
+  {
    "versao": "1.5.0",
    "data": "2026-12-20",
    "titulo": "",
