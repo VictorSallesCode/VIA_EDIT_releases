@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.7.6",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "Fábrica de vídeos: avisa quando você edita o roteiro ou troca o estilo depois do plano (a IA adapta as cenas ao texto e ao estilo novos), nova lista \"Minhas imagens\" para reusar imagens já enviadas (o × tira só do vídeo atual) e o plano visual longo não perde mais as últimas cenas."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.6/VIA_EDIT_codigo_1.7.6.zip",
+    "sha256": "d6c145cdeee86e2a22365b4597be237b8ecaf5c793070e9986b521184953b04c",
+    "tamanho": 8169218
+   }
+  },
+  {
    "versao": "1.7.5",
    "data": "2026-12-20",
    "titulo": "",
