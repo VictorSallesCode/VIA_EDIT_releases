@@ -1,6 +1,27 @@
 {
  "versoes": [
   {
+   "versao": "1.3.0",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [
+    "Fábrica de vídeos com galeria de estilos (com capa), fila para criar vários vídeos de uma vez (textos ou áudios) e botão \"Ajustar\" para pedir uma mudança em palavras, no vídeo todo ou só entre dois instantes."
+   ],
+   "correcoes": [
+    "os 3 Modelos de Legenda animados refinados: Brilho Karaokê acende letra por letra em ciano e congela no ritmo da fala; Foco + Linha Neon abre a linha neon durante a legenda e mostra pontinhos nas bordas ao terminar de abrir; Leitura Minimal ganha borda preta translúcida em volta das letras (na prévia e na exportação)."
+   ],
+   "melhorias": [
+    "A Fábrica de vídeos narrados agora cria também a trilha e os efeitos sonoros no clima do estilo escolhido (instrumentos de harpa, kalimba, caixinha de música…), com a trilha baixando sozinha quando você fala. Dá para desligar.",
+    "padrão criativo unificado em todas as folhas — o diretor agora usa a folha como apoio e inspiração para criar a maior parte das animações como cenas originais do zero (teto elevado de 4 para até 14 cenas) em vez de se congelar em tags prontas, e aplica o Modelo de Legenda escolhido mesmo ao manter cortes atuais."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.3.0/VIA_EDIT_codigo_1.3.0.zip",
+    "sha256": "f6968624e0abc48cb3a3a2f1f37c5dc2e235a4be352b25db22b15aa6e2ca09a2",
+    "tamanho": 8126421
+   }
+  },
+  {
    "versao": "1.0.2",
    "data": "2026-12-18",
    "titulo": "",
