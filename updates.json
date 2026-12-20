@@ -1,6 +1,23 @@
 {
  "versoes": [
   {
+   "versao": "1.7.0",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [
+    "a Fábrica de vídeos agora permite criar vários vídeos simultaneamente com IAs diferentes em paralelo (cada tarefa congela a IA/modelo escolhidos no disparo e usa guardrail de no máximo 2 renderizações Chrome ao mesmo tempo), além de corrigir o bug em que personagens recortados em canvas sumiam deixando só a sombra/máscara colorida.",
+    "câmera lenta no editor — o trecho ou o vídeo todo agora aceita velocidade abaixo de 1x (0,25x a 0,99x): até 0,75x o vídeo ganha quadros intermediários automáticos para o movimento ficar fluido, de 0,8x a 0,95x fica rápido e natural, e a voz continua no tom normal (sem afinar), com o tempo do vídeo aumentando na prévia e na exportação."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.0/VIA_EDIT_codigo_1.7.0.zip",
+    "sha256": "25316495a897555dc5fcf1392c5ce982d42eb0e157cbd713dad8eab33183d9d3",
+    "tamanho": 8161924
+   }
+  },
+  {
    "versao": "1.6.2",
    "data": "2026-12-20",
    "titulo": "",
