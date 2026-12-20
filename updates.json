@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.7.3",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "na Fábrica de vídeos, o botão “Criar vídeo” agora fica desabilitado até o roteiro e o plano visual serem organizados para aprovação (nos modos “Me conte o que quer” e “Prompt + roteiro guia”), com um aviso explicando o que falta; ele só libera quando o plano fica pronto, o pedido não mudou e o roteiro está preenchido."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.3/VIA_EDIT_codigo_1.7.3.zip",
+    "sha256": "7dd4e35054417d37ab0b4b5f8781716f2cc23700e9bda4549746dd9692951028",
+    "tamanho": 8164558
+   }
+  },
+  {
    "versao": "1.7.2",
    "data": "2026-12-20",
    "titulo": "",
