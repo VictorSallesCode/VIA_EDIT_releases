@@ -1,6 +1,23 @@
 {
  "versoes": [
   {
+   "versao": "1.7.7",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "na Fábrica de vídeos narrados, o recorte de fundo branco de personagens/folhas de quadros agora usa `cutoutSheet` (flood-fill só a partir das bordas de cada quadro), proibindo apagar pixels brancos globalmente para preservar 100% o branco dos olhos, dentes e brilhos.",
+    "personagens da Fábrica de vídeos não perdem mais o branco dos olhos e dos dentes (regra fixa para toda animação com personagem, recorte de fundo seguro e trava no código)."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.7/VIA_EDIT_codigo_1.7.7.zip",
+    "sha256": "f035a4e87a5c9f767dba3a45ec211081a7ce8f1ac6c10288a9a8f7d75b6f2086",
+    "tamanho": 8170985
+   }
+  },
+  {
    "versao": "1.7.6",
    "data": "2026-12-20",
    "titulo": "",
