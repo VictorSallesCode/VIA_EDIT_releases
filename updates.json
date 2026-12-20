@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.7.4",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "Câmera lenta bem mais rápida e sem parecer travada: a imagem é desacelerada em partes ao mesmo tempo, com andamento na barra; vídeos acima de 45 s usam mistura de quadros (rápida) e abaixo disso a interpolação de movimento; 0,8x a 0,99x também ficou mais suave (antes repetia quadros)."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.4/VIA_EDIT_codigo_1.7.4.zip",
+    "sha256": "a9bb36de27ce47980aeb98fa112f2fc52a8e3330ec14d8e3b218f427ef8edb24",
+    "tamanho": 8165808
+   }
+  },
+  {
    "versao": "1.7.3",
    "data": "2026-12-20",
    "titulo": "",
