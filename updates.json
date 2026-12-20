@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.6.1",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "os botões “📁 Vídeos prontos” e “📁 Pasta” na Fábrica de vídeos não abriam o Explorador; agora abrem a pasta certa e avisam se algo falhar."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.6.1/VIA_EDIT_codigo_1.6.1.zip",
+    "sha256": "0420fa1e4403b172ba9989a000db8d7aedc8065d04f4033df069e898a3b0ef85",
+    "tamanho": 8157682
+   }
+  },
+  {
    "versao": "1.6.0",
    "data": "2026-12-20",
    "titulo": "",
