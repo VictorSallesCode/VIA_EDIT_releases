@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.4.1",
+   "data": "2026-12-20",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "o cartão Fábrica de vídeos na página inicial abria uma página de erro; agora abre a Fábrica de vídeos certinha."
+   ],
+   "melhorias": [
+    "a folha de estilo agora conversa com o estilo de animação escolhido (a folha dá cores, fontes e clima; o estilo dá o movimento), e dá para escolher o Especialista da área também no Automático (Diretor dinâmico) e no Modo aula."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.4.1/VIA_EDIT_codigo_1.4.1.zip",
+    "sha256": "f64b97af52826bb6a17c8a4d898e5a9f625019369a73b4dc19889f1249d325f7",
+    "tamanho": 8129432
+   }
+  },
+  {
    "versao": "1.4.0",
    "data": "2026-12-20",
    "titulo": "",
