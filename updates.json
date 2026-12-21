@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.11.2",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "o personagem nos vídeos se move de forma natural e fluida: a boca segue a fala, ele pisca e respira, e faz gestos pequenos, lentos e espaçados, sem ficar mexendo o tempo todo (vale para todas as IAs)."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.11.2/VIA_EDIT_codigo_1.11.2.zip",
+    "sha256": "e9ebd3f9493205ceda9115ac2c0054c2ca22b3d3f1667a1ada320b0ebb9fce08",
+    "tamanho": 8114831
+   }
+  },
+  {
    "versao": "1.11.1",
    "data": "2026-12-21",
    "titulo": "",
