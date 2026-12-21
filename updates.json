@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.7.10",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "na Fábrica de vídeos, quando a IA mandava o código da animação dividido em mais de um bloco (ex.: dois blocos de JS), o app lia só o primeiro e o vídeo falhava; agora o app junta todos os blocos iguais e segue com a animação."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.10/VIA_EDIT_codigo_1.7.10.zip",
+    "sha256": "e3ab45eab19724eac5c770343b39d3542310e839286651cbefe44a9c1dea158a",
+    "tamanho": 8181168
+   }
+  },
+  {
    "versao": "1.7.9",
    "data": "2026-12-21",
    "titulo": "",
