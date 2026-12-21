@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.9.0",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [
+    "no painel \"Refinar este vídeo\" da Fábrica, o botão do plano visual agora leva o plano daquele vídeo de volta para a tela de planejar, abre um pop-up com o plano anterior e deixa você escolher a IA nova que vai revisar/refazer o plano a partir dele; os botões de copiar prompt/roteiro continuam copiando texto."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.9.0/VIA_EDIT_codigo_1.9.0.zip",
+    "sha256": "305ac055f1b0defe6573e4da447f18a47331d3c514104033e794d5caae79ec14",
+    "tamanho": 8186125
+   }
+  },
+  {
    "versao": "1.8.0",
    "data": "2026-12-21",
    "titulo": "",
