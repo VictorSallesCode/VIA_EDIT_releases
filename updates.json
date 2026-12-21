@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.7.8",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [
+    "na Fábrica de vídeos narrados, cada imagem enviada agora pode ser marcada como \"⭐ Principal\", \"👤 Secundário\" ou \"🎯 Objeto/Cenário\" (com rótulo opcional) e a IA pesquisa referências visuais na internet (opção ligada por padrão); além disso, as novas regras de qualidade de desenho (anatomia real de braços/pulsos/mãos, fim de bonecos genéricos, uso do próprio personagem e diagramas com rótulos) agora valem globalmente para todos os modos de vídeo e todas as IAs do app."
+   ],
+   "correcoes": [
+    "o Diretor dinâmico volta a usar o catálogo de animações prontas (o mesmo de antes da v410), encaixadas na zona livre do vídeo, e o fundo da folha entra nos blocos (o fundo da pele herdada não cobre mais o da folha)."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.7.8/VIA_EDIT_codigo_1.7.8.zip",
+    "sha256": "3922516b93744960eafd1ecf330a5db71bdcfb0dcee6e994606e7e8d41eb04cb",
+    "tamanho": 8106885
+   }
+  },
+  {
    "versao": "1.7.7",
    "data": "2026-12-20",
    "titulo": "",
