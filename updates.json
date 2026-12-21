@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.11.3",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "no Automático, folhas criadas por você (como a Tropical_azul) agora usam sempre os modelos, o fundo/kit e as cores delas — nunca mais a pele, os modelos ou as regras da folha antiga usada como referência (como a Elegante Champanhe)."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.11.3/VIA_EDIT_codigo_1.11.3.zip",
+    "sha256": "48e3b21b87c7d85b833b9941947b0aff3d27771c66979f08aafb359cfe5f5cdc",
+    "tamanho": 8189445
+   }
+  },
+  {
    "versao": "1.11.2",
    "data": "2026-12-21",
    "titulo": "",
