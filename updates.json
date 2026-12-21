@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.9.1",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "no painel \"Refinar este vídeo\" da Fábrica, o roteiro usado e o plano visual usado agora aparecem minimizados (recolhidos); clique no título de cada um para abrir o texto, mantendo os botões de copiar e de revisar com outra IA."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.9.1/VIA_EDIT_codigo_1.9.1.zip",
+    "sha256": "6337a6b27caf66454086ed060e9a022a0402ad350a6b8d84f5ba4b075db2446d",
+    "tamanho": 8186574
+   }
+  },
+  {
    "versao": "1.9.0",
    "data": "2026-12-21",
    "titulo": "",
