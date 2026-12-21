@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.11.4",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "os modelos das folhas guiadas (como a Tropical_azul) agora se adaptam ao conteúdo — texto grande e legível (inclusive listas em linhas), frasco do produto no cartão quando é perfume — e a tela dividida do Diretor dinâmico não corta mais as laterais; os próximos modelos guiados já nascem com essas regras."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.11.4/VIA_EDIT_codigo_1.11.4.zip",
+    "sha256": "8f734561f6c00012368a71ff28b51b61297272f43019c84a90ee25d21d48faf0",
+    "tamanho": 8193705
+   }
+  },
+  {
    "versao": "1.11.3",
    "data": "2026-12-21",
    "titulo": "",
