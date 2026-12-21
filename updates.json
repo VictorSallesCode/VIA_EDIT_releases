@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.11.5",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "os modelos das folhas guiadas (texto grande e legível, listas em linhas e frasco do produto no cartão) agora são aplicados de verdade no Automático e nas animações manuais."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.11.5/VIA_EDIT_codigo_1.11.5.zip",
+    "sha256": "0dfb292e4fcb1d42103de066cf09f64650538c7646b4a2b3c13e39564a91b087",
+    "tamanho": 8193758
+   }
+  },
+  {
    "versao": "1.11.4",
    "data": "2026-12-21",
    "titulo": "",
