@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.11.7",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "as cenas livres desenhadas pela IA agora guardam uma margem de segurança no texto e não cortam as letras quando a animação amplia o título (vale para todas as folhas)."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.11.7/VIA_EDIT_codigo_1.11.7.zip",
+    "sha256": "d68d39d0edc2c10f9ff82a4b0efe0c814e5a11a5ace9e52f03134cfb61b94399",
+    "tamanho": 8195265
+   }
+  },
+  {
    "versao": "1.11.6",
    "data": "2026-12-21",
    "titulo": "",
