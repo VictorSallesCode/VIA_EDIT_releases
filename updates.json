@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.11.0",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [
+    "no modo \"Texto pronto (só fala)\" da Fábrica, agora também existe a etapa \"✨ Montar plano visual do texto\": a IA mostra o esboço cena a cena usando exatamente o seu texto (sem alterar a fala) e só depois de aprovar o plano o vídeo é criado; se você mudar o texto, o app pede para refazer o plano."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.11.0/VIA_EDIT_codigo_1.11.0.zip",
+    "sha256": "5378bda4f63ca7c9678822874970993f57bd2d8ba39b0627f8ebd51075afdc76",
+    "tamanho": 8188549
+   }
+  },
+  {
    "versao": "1.10.1",
    "data": "2026-12-21",
    "titulo": "",
