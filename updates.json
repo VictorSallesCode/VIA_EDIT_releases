@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.8.0",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [
+    "na Fábrica de vídeos, ao abrir \"Refinar este vídeo\" agora aparecem o prompt/pedido, o roteiro e o plano visual que foram usados naquele vídeo, com botões de copiar (e \"Copiar tudo\") para reaproveitar em outro estilo ou vídeo."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.8.0/VIA_EDIT_codigo_1.8.0.zip",
+    "sha256": "50880410c30efb7a3485f013abff48f3bba35f729c7f93cebe56d835255422fa",
+    "tamanho": 8183569
+   }
+  },
+  {
    "versao": "1.7.10",
    "data": "2026-12-21",
    "titulo": "",
