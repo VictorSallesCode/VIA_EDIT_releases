@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.11.6",
+   "data": "2026-12-21",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "as cenas livres desenhadas pela IA (em qualquer folha) agora ajustam o tamanho do texto quando ele não cabe na caixa do desenho — títulos e chamadas não são mais cortados nas laterais."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.11.6/VIA_EDIT_codigo_1.11.6.zip",
+    "sha256": "07fe035f45decdf3f67bff36ac79fb09bad90cbacaf2c2eda1a903168278d9d3",
+    "tamanho": 8194883
+   }
+  },
+  {
    "versao": "1.11.5",
    "data": "2026-12-21",
    "titulo": "",
