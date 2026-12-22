@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.5",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "o recorte do personagem agora preserva o branco dos olhos e dentes (sem limpeza extra de pixels) e o personagem aparece menor num canto livre, sem tampar o texto ou o quadro; a Fábrica também barra esse tipo de limpeza e orienta a IA a manter o personagem fora do conteúdo."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.5/VIA_EDIT_codigo_1.12.5.zip",
+    "sha256": "31a32f326e1a15b1804c9945fb969e18c20200a35475d569109509eaa1636cf0",
+    "tamanho": 8204825
+   }
+  },
+  {
    "versao": "1.12.4",
    "data": "2026-12-22",
    "titulo": "",
