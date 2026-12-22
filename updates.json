@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.6",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a Fábrica de vídeos agora monta um caderno de arte antes de animar, pesquisa melhor a anatomia dos elementos e uma IA revisora olha vários quadros do filme, mandando corrigir desenhos feios, cenas pobres, personagens tampando o conteúdo, textos cortados e recortes errados antes de entregar o vídeo."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.6/VIA_EDIT_codigo_1.12.6.zip",
+    "sha256": "d910a77ed360f5bc44bf673fa3aea6dfd670c1e56ec6743429f737409fb27cf1",
+    "tamanho": 8209984
+   }
+  },
+  {
    "versao": "1.12.5",
    "data": "2026-12-22",
    "titulo": "",
