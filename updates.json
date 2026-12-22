@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.8",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [
+    "ao clicar em “Refinar este vídeo”, a Fábrica abre uma aba de edição com todas as ferramentas da criação (roteiro, voz, estilo, formato, imagens com nome e descrição, legenda, som, plano visual e IA) e permite marcar exatamente o que mudar; dá para manter várias abas de edições abertas junto com “Novo vídeo”."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.8/VIA_EDIT_codigo_1.12.8.zip",
+    "sha256": "98399bdefe36f66a7bd749c692f0b1dc3459eb9abcaf196f57988da790a03557",
+    "tamanho": 8222828
+   }
+  },
+  {
    "versao": "1.12.7",
    "data": "2026-12-22",
    "titulo": "",
