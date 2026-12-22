@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.3",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "a Fábrica de vídeos agora evita e corrige animações que quebram ao abrir (silêncios da narração e caminhos de desenho no canvas), tenta uma correção a mais e informa o instante exato do erro."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.3/VIA_EDIT_codigo_1.12.3.zip",
+    "sha256": "060cb6521b8ab82dc83921dc4b5705e9492bed92442b155452aad4dc82da6cc3",
+    "tamanho": 8201167
+   }
+  },
+  {
    "versao": "1.12.2",
    "data": "2026-12-22",
    "titulo": "",
