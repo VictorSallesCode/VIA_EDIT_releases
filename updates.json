@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.12.1",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "se a IA falhar no estudo do vídeo, o Automático agora pausa e mostra \"Continuar de onde parou\" em vez de perder a edição; \"Gerar imagem com IA\" e \"Avisar o suporte\" voltaram a funcionar."
+   ],
+   "melhorias": [
+    "o estilo de desenho agora também vale para o Diretor criativo (todos os tipos de vídeo) e para o botão \"Aplicar com o Claude\" nas animações feitas à mão; a folha continua mandando nas cores e no fundo."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.1/VIA_EDIT_codigo_1.12.1.zip",
+    "sha256": "42a965279f124a3c1b9428e807d423c6b231db14f431c3810c021ae075f0e01a",
+    "tamanho": 8198320
+   }
+  },
+  {
    "versao": "1.12.0",
    "data": "2026-12-22",
    "titulo": "",
