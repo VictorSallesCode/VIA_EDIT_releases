@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.4",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "a Fábrica de vídeos agora carrega as imagens antes de montar a animação (o recorte do personagem funciona de verdade), barra funções que não existem (como a chuva que quebrava a página), exige recorte de imagens com fundo branco e orienta a IA a não tampar a cena com páginas em branco; nas revisões, a IA precisa resolver de fato o defeito apontado."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.4/VIA_EDIT_codigo_1.12.4.zip",
+    "sha256": "43c41c82175e908a3326763f16d381b8bd4bbe874409c76db63dc607714013e4",
+    "tamanho": 8204387
+   }
+  },
+  {
    "versao": "1.12.3",
    "data": "2026-12-22",
    "titulo": "",
