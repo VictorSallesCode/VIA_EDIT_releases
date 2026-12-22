@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.2",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "o app agora confere as animações antes de usar (texto faltando, cortado, sobreposto ou errado) e troca as reprovadas por um modelo pronto; na prévia da tela dividida você não aparece mais duplicado."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.2/VIA_EDIT_codigo_1.12.2.zip",
+    "sha256": "a1f78c31198ce28271339ddf9b8d31e5a46687630676e461cf21632ae2dd1db4",
+    "tamanho": 8198711
+   }
+  },
+  {
    "versao": "1.12.1",
    "data": "2026-12-22",
    "titulo": "",
