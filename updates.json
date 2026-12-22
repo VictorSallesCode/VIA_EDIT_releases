@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.0",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [
+    "o Diretor dinâmico agora desenha as animações com um estilo da biblioteca (escolhido sozinho pelo app, ou por você) usando o fundo e as cores da sua folha; se o desenho falhar, entra automaticamente o modelo pronto do catálogo. As animações criadas à mão também aprendem a desenhar com o estilo (campo \"Desenho\")."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.0/VIA_EDIT_codigo_1.12.0.zip",
+    "sha256": "06a325e42821ae194f5709822098cd376e327dcf1b55d951267ef38aa587414d",
+    "tamanho": 8124009
+   }
+  },
+  {
    "versao": "1.11.7",
    "data": "2026-12-21",
    "titulo": "",
