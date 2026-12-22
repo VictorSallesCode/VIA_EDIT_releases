@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.7",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "as animações da Fábrica e do Diretor (modo aula) agora guardam o código real da cena e aplicam de verdade os pedidos e revisões da IA (com imagem, textos e marcadores), duram o bloco inteiro sem sumir na metade, não aceitam tempo negativo no GSAP que apagava a cena cedo, e os desenhos de animais/objetos (baleia, lula) saem mais caprichados e reconhecíveis."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.7/VIA_EDIT_codigo_1.12.7.zip",
+    "sha256": "68a04b40a90e86a2432e89617f6cdf6b3c32fd19a5b92a0ddc414bbf4758bfc8",
+    "tamanho": 8213720
+   }
+  },
+  {
    "versao": "1.12.6",
    "data": "2026-12-22",
    "titulo": "",
