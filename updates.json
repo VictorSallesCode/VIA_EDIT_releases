@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.14.3",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "se o navegador que grava o vídeo cair no meio, o app tenta gravar de novo antes de desistir."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.14.3/VIA_EDIT_codigo_1.14.3.zip",
+    "sha256": "1e08b77e6c60b7d6a48d4ec9bbfdcc5177b4157a8e7adc3a3ead9e38f5ea0320",
+    "tamanho": 8235458
+   }
+  },
+  {
    "versao": "1.14.2",
    "data": "2026-12-23",
    "titulo": "",
