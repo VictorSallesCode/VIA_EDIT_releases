@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.9",
+   "data": "2026-12-22",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "as abas de edição da Fábrica não misturam mais os dados: cada pedido, plano, imagem enviada e refinamento fica preso ao vídeo e à aba certa, mesmo trocando de aba, recarregando a página ou com tarefas rodando em segundo plano."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.9/VIA_EDIT_codigo_1.12.9.zip",
+    "sha256": "f171f1927ab39fb62366235a8fbe1df01d5950946ceb15404a0ef2ec5084b4a0",
+    "tamanho": 8224778
+   }
+  },
+  {
    "versao": "1.12.8",
    "data": "2026-12-22",
    "titulo": "",
