@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.14.0",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "agora dá para cancelar vídeos, refinamentos e lotes em andamento na Fábrica; o que já estava pronto continua salvo. E trocar só a voz ou o som em \"Gerar novo vídeo\" voltou a funcionar."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.14.0/VIA_EDIT_codigo_1.14.0.zip",
+    "sha256": "8abab94dc4691c9b06903cb2995ba3ba204cd850aee2dff568111187e148c87d",
+    "tamanho": 8233192
+   }
+  },
+  {
    "versao": "1.13.0",
    "data": "2026-12-23",
    "titulo": "",
