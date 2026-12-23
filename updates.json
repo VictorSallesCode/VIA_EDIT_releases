@@ -1,6 +1,26 @@
 {
  "versoes": [
   {
+   "versao": "1.15.0",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "o app agora pede para entrar com o e-mail autorizado e um código que chega nele."
+   ],
+   "correcoes": [
+    "a trilha e os efeitos da Fábrica de vídeos voltaram a funcionar no app instalado pelo instalador.",
+    "a voz offline da Fábrica funciona também quando a pasta do app ou o usuário do Windows tem acento no nome.",
+    "o Antigravity conecta logo depois de instalado, sem precisar fechar e abrir o app."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.15.0/VIA_EDIT_codigo_1.15.0.zip",
+    "sha256": "24f49b5fa12a235cf9cb7130ebaba7c38e6ae9f5750233a8cb9f141e813e38a5",
+    "tamanho": 8252510
+   }
+  },
+  {
    "versao": "1.14.3",
    "data": "2026-12-23",
    "titulo": "",
