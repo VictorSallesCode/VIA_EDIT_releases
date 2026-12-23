@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.14.1",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "a criação em lote agora respeita tempo máximo, especialista, imagens, modo do estilo e pesquisa visual."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.14.1/VIA_EDIT_codigo_1.14.1.zip",
+    "sha256": "20c4aae1ea5c430a33eeefdd5dbb4751ced17f50d9d06ceebba28ea57d7c7395",
+    "tamanho": 8233534
+   }
+  },
+  {
    "versao": "1.14.0",
    "data": "2026-12-23",
    "titulo": "",
