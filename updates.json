@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.17.0",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "Efeitos sonoros automáticos no instante em que cada animação aparece, com o volume ajustado à sua voz. Escolha discreto, marcante ou sem som no Automático, e refaça quando quiser na aba Sons."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.17.0/VIA_EDIT_codigo_1.17.0.zip",
+    "sha256": "c1a53cb4d5fdb6875e233c90d288ec0bdd167180ebedfc3ccc2f900fb7fb5053",
+    "tamanho": 8586918
+   }
+  },
+  {
    "versao": "1.16.0",
    "data": "2026-12-23",
    "titulo": "",
