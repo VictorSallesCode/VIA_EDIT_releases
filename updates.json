@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.13.0",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "escolha entre todos os modelos do Claude (Opus, Sonnet, Haiku e Fable) no editor e na Fábrica; e respostas mais estáveis: os plugins do seu Claude Code não entram mais no meio, a edição automática tenta de novo quando a IA falha e mostra o motivo real."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.13.0/VIA_EDIT_codigo_1.13.0.zip",
+    "sha256": "94b19ec0dad0f74689c5b2fc7691895555fb5ff3455f926f1f9e731c56e31b14",
+    "tamanho": 8232093
+   }
+  },
+  {
    "versao": "1.12.12",
    "data": "2026-12-23",
    "titulo": "",
