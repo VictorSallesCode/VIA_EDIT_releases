@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.14.2",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a F?brica avisa quando um v?deo foi feito sem alguma etapa, como a pesquisa visual."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.14.2/VIA_EDIT_codigo_1.14.2.zip",
+    "sha256": "107b94b9a4deb5a848920f41a60375bf7af6fe9bf744863f744cb294c2347dd3",
+    "tamanho": 8235182
+   }
+  },
+  {
    "versao": "1.14.1",
    "data": "2026-12-23",
    "titulo": "",
