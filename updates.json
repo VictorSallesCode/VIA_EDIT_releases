@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.11",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "mudanças feitas na tela e pelo app ao mesmo tempo agora são juntadas, em vez de uma apagar a outra."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.11/VIA_EDIT_codigo_1.12.11.zip",
+    "sha256": "ddc72d77a9575514ea555555c4488461c4ea19f0fed28676a9254e9babf7ac49",
+    "tamanho": 8229195
+   }
+  },
+  {
    "versao": "1.12.10",
    "data": "2026-12-23",
    "titulo": "",
