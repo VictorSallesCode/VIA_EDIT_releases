@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.12",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "o app agora recusa pedidos vindos de sites abertos no navegador, protegendo os seus projetos."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.12/VIA_EDIT_codigo_1.12.12.zip",
+    "sha256": "8da1143d0cdc341798c620582e7b2cb092949d097ca5982dfbe6242286c04d9b",
+    "tamanho": 8230079
+   }
+  },
+  {
    "versao": "1.12.11",
    "data": "2026-12-23",
    "titulo": "",
