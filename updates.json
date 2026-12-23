@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.12.10",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "na aba de edi??o da F?brica agora tem o bot?o ??? Gerar novo v?deo (pasta nova)?: ele reaproveita roteiro, voz, imagens e o v?deo atual e aplica as escolhas/estilo novo numa c?pia em outra pasta, sem alterar o v?deo original."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.12.10/VIA_EDIT_codigo_1.12.10.zip",
+    "sha256": "71a24bbc698dd9ecfe829dfa5e27b583a9e5ebaa4c346b3507c80044b14aa4b6",
+    "tamanho": 8226886
+   }
+  },
+  {
    "versao": "1.12.9",
    "data": "2026-12-22",
    "titulo": "",
