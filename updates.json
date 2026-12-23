@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.16.0",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "na Fábrica de vídeos, cada vídeo agora tem nome (e a pasta dele também), há uma conferência rápida das escolhas antes de criar, e a tela de mudanças ficou mais simples: o que mudar, onde mudar e a sua explicação."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.16.0/VIA_EDIT_codigo_1.16.0.zip",
+    "sha256": "7d8fcd4e8ffd4cdd58e0e5fd947814b01a045043158f1d94c5bb061cdb8dc2a3",
+    "tamanho": 8258548
+   }
+  },
+  {
    "versao": "1.15.0",
    "data": "2026-12-23",
    "titulo": "",
