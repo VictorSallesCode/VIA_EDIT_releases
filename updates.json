@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.29.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "quando o vídeo da Fábrica cita uma pessoa famosa, um lugar ou uma marca, o app procura uma foto real livre para mostrar; de quem não achar, o planejamento deixa um espaço em branco para você colocar a foto, e os créditos ficam prontos para copiar. Perfume, tênis, relógio e outros produtos entram com a foto real; flores, comidas e personagens a IA desenha no estilo do vídeo, olhando uma foto quando a primeira não ficar boa."
+   ],
+   "correcoes": [
+    "na Fábrica, as imagens do planejamento a partir da nona não entravam no vídeo; agora entram todas."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.29.0/VIA_EDIT_codigo_1.29.0.zip",
+    "sha256": "5641bae4dccd44a430c386344ec870ad1e74348fda9544b4d34485673810860d",
+    "tamanho": 9586391
+   }
+  },
+  {
    "versao": "1.28.6",
    "data": "2026-12-24",
    "titulo": "",
