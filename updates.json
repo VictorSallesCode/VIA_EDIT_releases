@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.30.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "os textos das animações saem com os acentos certos, o seu nome no cartão Me siga não é mais trocado e, nas telas cheias, o título não fica por baixo da legenda."
+   ],
+   "melhorias": [
+    "a edição automática agora monta o roteiro inteiro antes de cortar (começo, meio e fim, sem frase pela metade e sem repetir assunto), não come mais palavras na fala nem na legenda, coloca mais transições e imagens pequenas ao seu lado enquanto você fala; e ao diminuir a câmera com uma tela cheia atrás, só você diminui, sem o fundo do vídeo."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.30.0/VIA_EDIT_codigo_1.30.0.zip",
+    "sha256": "2e8cf69a978ebdd5c80031df074017270f3b3fa552f90f49ce2d56720043297e",
+    "tamanho": 9606567
+   }
+  },
+  {
    "versao": "1.29.0",
    "data": "2026-12-24",
    "titulo": "",
