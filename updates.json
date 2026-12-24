@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.28.2",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "corrigido o contador do React 2 (você no canto) que exibia \"12 horas\" em faixas como \"6 a 7 horas\", centralizado o anel (escalando margens negativas) e alinhada a duração do React 2 para não terminar antes do enquadramento; melhoradas as transições automáticas entre mudanças de assunto, o pulso das letras em cenas de impacto e o uso de blocos em formato de adesivo flutuante."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.28.2/VIA_EDIT_codigo_1.28.2.zip",
+    "sha256": "48dbced19b26f975889eafdd7f9ec93e403f3a93ea6af7439a029fa9dac009f1",
+    "tamanho": 9571862
+   }
+  },
+  {
    "versao": "1.28.1",
    "data": "2026-12-24",
    "titulo": "",
