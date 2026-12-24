@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.30.1",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "na Fábrica, as imagens criadas pela IA contavam no limite de 8 e impediam você de colocar as suas; agora cabem até 33 por vídeo."
+   ],
+   "melhorias": [
+    "na Fábrica, ao refazer ou refinar o planejamento, as imagens e pesquisas já feitas são aproveitadas e só se busca o que falta; a imagem que você tira no × é excluída do computador e não volta."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.30.1/VIA_EDIT_codigo_1.30.1.zip",
+    "sha256": "6215875e1b96f909146522b21646386ca0d657e2c7a9837ae92cff296089760e",
+    "tamanho": 9609663
+   }
+  },
+  {
    "versao": "1.30.0",
    "data": "2026-12-24",
    "titulo": "",
