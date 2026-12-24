@@ -1,6 +1,25 @@
 {
  "versoes": [
   {
+   "versao": "1.21.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "na Fábrica, a IA lê o roteiro, percebe quais imagens faltam e cria sozinha, já no estilo do vídeo escolhido (dá para desligar em “Criar sozinha as imagens que faltarem”)."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "a Fábrica abre mais rápido: na tela ficam só os 3 últimos vídeos, e o botão “Vídeos prontos” abre uma janela com todos.",
+    "cada folha agora tem os próprios sons (ar suave na Elegante, bolha na Pop art, tinido no Metalizado, tecla no Geométrico…) e o texto dela explica os sons e as transições que usa. A folha guiada ganhou as transições automáticas, só onde o assunto muda."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.21.0/VIA_EDIT_codigo_1.21.0.zip",
+    "sha256": "1e618afba2956d06f2de60ec3bf5ae0f456408bd2290706f9158c45344545874",
+    "tamanho": 9174498
+   }
+  },
+  {
    "versao": "1.20.1",
    "data": "2026-12-24",
    "titulo": "",
