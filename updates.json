@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.28.4",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "removida a trava que proibia a Fábrica de vídeos narrados de pedir/gerar imagens de frascos de perfume, produtos e marcas reais; a busca de imagens reais da Fábrica agora consulta automaticamente a biblioteca de perfumaria e o Fragrantica antes da Wikimedia."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.28.4/VIA_EDIT_codigo_1.28.4.zip",
+    "sha256": "502cb700f64199dc4a2d67e7dc897f8ed016e5fa48eb98dc3f0f3022d0c83cf1",
+    "tamanho": 9573751
+   }
+  },
+  {
    "versao": "1.28.3",
    "data": "2026-12-24",
    "titulo": "",
