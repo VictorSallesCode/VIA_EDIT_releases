@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.27.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "no Modo aula, o Diretor dinâmico ganhou a opção “Animações por cima do vídeo (fundo transparente)”: a IA olha quadros do seu vídeo e posiciona os gráficos ao seu redor, sem esconder você, acompanhando onde você está e para onde aponta; o estilo de animação escolhido vira uma camada transparente e as cenas com fundo próprio continuam disponíveis."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.27.0/VIA_EDIT_codigo_1.27.0.zip",
+    "sha256": "ca06c34fefe2a8017ca6f5ec11f707e2334944ef25cba44afa16afd2ef73811e",
+    "tamanho": 9568386
+   }
+  },
+  {
    "versao": "1.26.0",
    "data": "2026-12-24",
    "titulo": "",
