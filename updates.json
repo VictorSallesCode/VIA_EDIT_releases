@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.28.5",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "removidas em todo o aplicativo (editor principal, webimg, telas por IA, Modo aula e Fábrica) as travas que bloqueavam buscas e criação de imagens contendo perfume, frasco, produtos ou marcas — agora {{img:...}} e a busca de imagens funcionam livremente (priorizando fotos reais da biblioteca/Fragrantica quando existentes)."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.28.5/VIA_EDIT_codigo_1.28.5.zip",
+    "sha256": "a1fa17c2eb0e9f0008e2ba4e6a337270856fd54e8829147f6f68ff396a7b6d15",
+    "tamanho": 9573752
+   }
+  },
+  {
    "versao": "1.28.4",
    "data": "2026-12-24",
    "titulo": "",
