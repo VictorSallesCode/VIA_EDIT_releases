@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.26.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "as imagens por IA do app agora usam a Agnes AI como principal e o Cloudflare como reserva autom?tica quando o limite ou uma falha acontecer, inclusive nas imagens de refer?ncia e nos caminhos do Antigravity."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.26.0/VIA_EDIT_codigo_1.26.0.zip",
+    "sha256": "308d9eeae7433f08cac0ec991450226611a862270d55561fdf7da6e0d724e77a",
+    "tamanho": 9564588
+   }
+  },
+  {
    "versao": "1.25.1",
    "data": "2026-12-24",
    "titulo": "",
