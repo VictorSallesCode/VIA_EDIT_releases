@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.22.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "quando você destaca uma ou duas notas, ou recomenda para um lugar, um clima ou uma ocasião (\"perfeito para o frio\", \"bom para a academia\"), entra uma tela cheia com uma imagem criada por IA, no estilo da folha, com passagem suave e sons na entrada e no texto. Três ou mais notas juntas continuam na faixa de notas. Dá para pôr à mão em Nota olfativa, estilo Tela cheia. No Diretor dinâmico, até duas animações do vídeo também podem acontecer por cima de uma imagem criada na hora."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.22.0/VIA_EDIT_codigo_1.22.0.zip",
+    "sha256": "96603501b8c6e21205721c8ad82f25f6f5702a24a8c28d63a17bec59a76da0b1",
+    "tamanho": 9412588
+   }
+  },
+  {
    "versao": "1.21.0",
    "data": "2026-12-24",
    "titulo": "",
