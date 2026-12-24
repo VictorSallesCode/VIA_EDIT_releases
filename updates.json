@@ -1,6 +1,25 @@
 {
  "versoes": [
   {
+   "versao": "1.20.1",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "quem não tinha todas as partes do app via erros como \"Defina LEMO_HOME\"; agora a Fábrica de vídeos e o Diagnóstico mostram um botão que baixa e instala sozinho o que falta.",
+    "o som da passagem do gancho não some mais em computador sem os sons extras, e os avisos do que falta instalar agora mostram onde clicar."
+   ],
+   "melhorias": [
+    "na Fábrica de vídeos, o campo de escolher áudio ganhou visual novo: dá para clicar ou arrastar, mostra o nome e o tamanho do arquivo e tem botão para tirar."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.20.1/VIA_EDIT_codigo_1.20.1.zip",
+    "sha256": "31e6a6bece8257093fc9b60daa3872e8e84f1d0ecbd5e7e52234e679b072e4d0",
+    "tamanho": 8941903
+   }
+  },
+  {
    "versao": "1.20.0",
    "data": "2026-12-23",
    "titulo": "",
