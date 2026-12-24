@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.28.3",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "no modo de edição da Fábrica, o planejamento agora usa a instrução escrita em “O que você quer mudar”, pesquisa e cria as imagens do plano (até 15 por IA) para você aprovar antes de aplicar e busca as fotos reais dos frascos dos perfumes citados para entrarem no plano e no vídeo."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.28.3/VIA_EDIT_codigo_1.28.3.zip",
+    "sha256": "850041556edc937c27c009a868773983a9fb4d0d34916d365f253c9ad2d52d5f",
+    "tamanho": 9573255
+   }
+  },
+  {
    "versao": "1.28.2",
    "data": "2026-12-24",
    "titulo": "",
