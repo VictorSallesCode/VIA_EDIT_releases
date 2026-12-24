@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.24.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "quando o crédito de imagens por IA acaba, a Fábrica não perde mais o desenho: ela mede fotos reais de cada objeto, bicho ou lugar e desenha tudo no próprio vídeo, inclusive pessoas que falam, piscam e gesticulam, com vários cabelos, roupas e expressões."
+   ],
+   "correcoes": [
+    "se um som do próprio app sumir da pasta, ele é refeito na hora; as transições nunca mais ficam mudas por isso."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.24.0/VIA_EDIT_codigo_1.24.0.zip",
+    "sha256": "63f180858e2b1fedba71791f0ecf9114e2a8f5c42d9eec734b3d182d47c06577",
+    "tamanho": 9557068
+   }
+  },
+  {
    "versao": "1.23.1",
    "data": "2026-12-24",
    "titulo": "",
