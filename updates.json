@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.28.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "a Fábrica de vídeos agora faz o planejamento também no modo “Áudio meu” (transcrição, cenas e imagens para aprovar antes de criar) e ganhou o campo opcional “Me conte o que você quer no vídeo” para orientar personagens, cenário e foco; o limite de imagens criadas por IA subiu para 15 por vídeo."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.28.0/VIA_EDIT_codigo_1.28.0.zip",
+    "sha256": "b7c6c22df5260349b69a2d9681a5cb995d265d4eb8fa79b81e0e215744d6322a",
+    "tamanho": 9570574
+   }
+  },
+  {
    "versao": "1.27.0",
    "data": "2026-12-24",
    "titulo": "",
