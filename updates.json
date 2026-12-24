@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.23.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "planejamento do vídeo com as imagens já prontas antes de criar (dá para ampliar e tirar), folha de poses do mesmo personagem ou animal, página de estilos \"Criados por mim\" com o \"Caderno de animação explicativo\" e desenhos muito melhores em todos os estilos."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.23.0/VIA_EDIT_codigo_1.23.0.zip",
+    "sha256": "0e775be7ab5cc8bbc0a6682793369a69f5de6013dc065cb7f7a8738c47cf68af",
+    "tamanho": 9540862
+   }
+  },
+  {
    "versao": "1.22.0",
    "data": "2026-12-24",
    "titulo": "",
