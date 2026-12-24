@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.19.1",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a Fábrica de vídeos ficou mais simples: saíram o botão \"Vários (fila)\" e o campo \"Como aplicar o estilo\"; agora é só escolher o estilo de animação."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.19.1/VIA_EDIT_codigo_1.19.1.zip",
+    "sha256": "90b6135ca985dc902f5fb2077728886eb9abc2723d12f86e0ca4edd8b986a92f",
+    "tamanho": 8927818
+   }
+  },
+  {
    "versao": "1.19.0",
    "data": "2026-12-23",
    "titulo": "",
