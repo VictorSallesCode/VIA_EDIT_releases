@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.23.1",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "Fábrica de vídeos mais simples: um só campo para contar o que você quer (ideia, prompt com roteiro ou texto pronto, a IA entende qual é), com legenda, trilha, efeitos, pesquisa e imagens sempre ligados, e a escolha da IA na engrenagem ⚙️ do canto."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.23.1/VIA_EDIT_codigo_1.23.1.zip",
+    "sha256": "276e6587554d1102cdca3adc89528cf1443799ee556119673328166583dc451f",
+    "tamanho": 9539043
+   }
+  },
+  {
    "versao": "1.23.0",
    "data": "2026-12-24",
    "titulo": "",
