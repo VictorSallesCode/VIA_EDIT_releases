@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.20.0",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "fotos criadas por IA, de graça, no lugar do Pexels: descreva a foto na Fábrica ou deixe a IA criar as que combinam com a fala; as cenas dos diretores também usam. Clique na miniatura para ver a imagem grande."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.20.0/VIA_EDIT_codigo_1.20.0.zip",
+    "sha256": "2cf2ed0d3b615427fd926c621a630d1993e9ec253e23fd3dc687637b40ca9f4c",
+    "tamanho": 8927596
+   }
+  },
+  {
    "versao": "1.19.1",
    "data": "2026-12-23",
    "titulo": "",
