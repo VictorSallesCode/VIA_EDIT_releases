@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.25.1",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a instalação não pergunta mais sobre o que são os seus vídeos. O app descobre sozinho o assunto de cada vídeo pela fala e usa o especialista certo."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.25.1/VIA_EDIT_codigo_1.25.1.zip",
+    "sha256": "3909182d9aa48260e4d7e755f08e0aea1541f0d80102405073ac7e3cf073b874",
+    "tamanho": 9563193
+   }
+  },
+  {
    "versao": "1.25.0",
    "data": "2026-12-24",
    "titulo": "",
