@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.18.0",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "fotos profissionais grátis do Pexels: busque e use na Fábrica de vídeos, deixe a IA escolher as fotos em tela cheia e, com a chave ligada, as cenas dos diretores também usam essas fotos de fundo."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.18.0/VIA_EDIT_codigo_1.18.0.zip",
+    "sha256": "13b0886981a29d8ec28563ef98f26cbbb9b78ee57a123fa32b4232c15c5c510e",
+    "tamanho": 8925136
+   }
+  },
+  {
    "versao": "1.17.0",
    "data": "2026-12-23",
    "titulo": "",
