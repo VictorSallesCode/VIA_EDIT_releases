@@ -1,6 +1,25 @@
 {
  "versoes": [
   {
+   "versao": "1.19.0",
+   "data": "2026-12-23",
+   "titulo": "",
+   "novidades": [
+    "whip e zoom entre cortes agora têm movimento de câmera de verdade (aceleram, borram e freiam) e som próprio, que dá para desligar em cada corte; entrou o \"Zoom para fora\"; e \"Transições dinâmicas\" passou a usar mesmo whips, zooms e flashes, diferente de \"Sutis\".",
+    "transições automáticas onde o assunto muda, no estilo de cada folha e em todos os tipos de vídeo, com som só na mudança maior; dá para desligar em \"🎞 Transições\" ao lado dos efeitos sonoros."
+   ],
+   "correcoes": [
+    "quando uma transição não cabe no corte (trecho muito curto ou no fim do vídeo), o som dela não toca mais sozinho."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.19.0/VIA_EDIT_codigo_1.19.0.zip",
+    "sha256": "7453eef00c4016ac2f49f87d1babfaf32afca1dbef464487f0f07a09fcf9673c",
+    "tamanho": 8928557
+   }
+  },
+  {
    "versao": "1.18.0",
    "data": "2026-12-23",
    "titulo": "",
