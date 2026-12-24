@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.28.6",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a Fábrica de vídeos narrados agora busca fotos reais de marcas na biblioteca local (ex.: WePink) e de produtos na web via WebSearch + recorte automático (ex.: Leite de Rosas), e exibe as imagens descartadas pela conferência da IA numa seção separada para você ampliar e aproveitar com 1 clique (+)."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.28.6/VIA_EDIT_codigo_1.28.6.zip",
+    "sha256": "a45f351fd08639b0abff7590c3f3e00ecc805a9b599390ba04f83e60cbc76c0a",
+    "tamanho": 9575449
+   }
+  },
+  {
    "versao": "1.28.5",
    "data": "2026-12-24",
    "titulo": "",
