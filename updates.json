@@ -1,6 +1,28 @@
 {
  "versoes": [
   {
+   "versao": "1.25.0",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [
+    "as telas com imagem ganharam bordas e detalhes que se desenham na cara de cada folha (arabescos, cantoneiras, retícula, luz correndo pela borda e faíscas), sempre longe do texto."
+   ],
+   "correcoes": [
+    "o especialista da área escolhido na tela do automático agora é usado no vídeo; antes a escolha era ignorada.",
+    "imagens pedidas pela IA que sumiam sem aviso (descrição longa, fundo que citava perfume ou nenhuma foto boa na internet) agora entram no vídeo."
+   ],
+   "melhorias": [
+    "nas edições de vídeo a IA não desenha mais pessoas nem mãos, e os objetos entram como imagem pronta (foto real ou criada por IA); só quando a imagem não vem, por exemplo sem crédito, o objeto é desenhado com capricho.",
+    "a tela do automático ficou simples: tipo de vídeo, visual (com miniaturas) e duração. O resto está em \"Mais opções\"."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.25.0/VIA_EDIT_codigo_1.25.0.zip",
+    "sha256": "2ad80ced95affa9c0a1ee7b7d0422838ef524a4cccd6dc7d92b620968c90921f",
+    "tamanho": 9561695
+   }
+  },
+  {
    "versao": "1.24.0",
    "data": "2026-12-24",
    "titulo": "",
