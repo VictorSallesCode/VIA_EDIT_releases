@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.28.1",
+   "data": "2026-12-24",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "no modo “Áudio meu” da Fábrica agora também dá para enviar imagens ou personagens (o mesmo campo do modo Texto, com “Minhas imagens”, “Criar com IA” e o modo de animar/redesenhar), e o planejamento do áudio já usa essas imagens e referências."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.28.1/VIA_EDIT_codigo_1.28.1.zip",
+    "sha256": "e0c62e276a30700c0118bda526b37f162d9d7ff7ca16fde515e41c38dd1c8a21",
+    "tamanho": 9570644
+   }
+  },
+  {
    "versao": "1.28.0",
    "data": "2026-12-24",
    "titulo": "",
