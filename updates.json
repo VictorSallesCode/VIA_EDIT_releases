@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.32.0",
+   "data": "2026-12-25",
+   "titulo": "",
+   "novidades": [
+    "ganchos de verdade na linha do tempo. A edição automática separa até 4 opções de gancho e mostra no alto da tela; ao escolher, o trecho entra no começo do vídeo, da linha do tempo e da lista de legendas. E agora dá para arrastar qualquer bloco do vídeo para outro lugar: legenda, efeitos e sons vão junto."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.32.0/VIA_EDIT_codigo_1.32.0.zip",
+    "sha256": "6c9b7b1173e4d648e5a570f123ee2afc59aa65bc02a5d296242279057cb01693",
+    "tamanho": 9618588
+   }
+  },
+  {
    "versao": "1.31.0",
    "data": "2026-12-24",
    "titulo": "",
