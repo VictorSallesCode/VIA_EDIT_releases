@@ -1,6 +1,23 @@
 {
  "versoes": [
   {
+   "versao": "1.36.0",
+   "data": "2026-12-25",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "O corte automático escolhe melhor o que fica: ouve de novo os trechos em que a transcrição escondia tosse e gagueira, compara as tentativas da mesma frase e relê o resultado como quem nunca viu a gravação, para não sobrar frase sem sentido ou sem contexto. As animações não ganham mais enfeite sorteado, as imagens pequenas seguem o assunto da frase e acordes como o chipre ganham uma imagem própria.",
+    "As imagens pequenas só entram para um objeto citado de verdade ou para uma expressão que elas reforçam (\"sem tempo\" = relógio); palavra solta não vira mais desenho (\"casa de fragrância\" não é uma casinha, \"bonito\" não é flor). E a IA pesquisa o que é cada perfume, marca e termo citado antes de escolher os cortes."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.36.0/VIA_EDIT_codigo_1.36.0.zip",
+    "sha256": "2bf32bf9feb21e6d83b7f942ec1857d11eccfc8bd83c0c35a03e529ee53a31e9",
+    "tamanho": 9670498
+   }
+  },
+  {
    "versao": "1.35.0",
    "data": "2026-12-25",
    "titulo": "",
