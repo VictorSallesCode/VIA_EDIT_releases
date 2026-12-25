@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.34.0",
+   "data": "2026-12-25",
+   "titulo": "",
+   "novidades": [
+    "Agora dá para escolher também a cor secundária do visual. No Elegante Esmeralda, o verde (palavras pequenas, detalhes e fundo) pode virar a cor que você quiser."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "Visual Elegante Champanhe refeito: letra com acabamento de joia, anel fino de luz em volta do frasco e cantos delicados (saíram a mesa, as bolhas e o arco). A letra e os cantos já vêm nesta atualização; as telas cheias com o anel chegam com o próximo instalador completo."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.34.0/VIA_EDIT_codigo_1.34.0.zip",
+    "sha256": "9868a73f6fad3e8b131de480271eb6ab566c83873623a2a07eecf0ec1060a8b2",
+    "tamanho": 9655848
+   }
+  },
+  {
    "versao": "1.32.0",
    "data": "2026-12-25",
    "titulo": "",
