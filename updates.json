@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.35.0",
+   "data": "2026-12-25",
+   "titulo": "",
+   "novidades": [
+    "legenda \"Negativo\" (clara no escuro, escura no claro; aceita cor, borda, caixa e translucidez) e legenda \"Gancho visual\" (começo grande com som de tecla e palavra forte em negativo); e o \"Só legendas\" agora mantém o vídeo inteiro, sem nenhum corte."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.35.0/VIA_EDIT_codigo_1.35.0.zip",
+    "sha256": "525292fa7ba8233cfce7a46e54f40c7213dd6af9184232da4b0e787adbfcd2fa",
+    "tamanho": 9662148
+   }
+  },
+  {
    "versao": "1.34.0",
    "data": "2026-12-25",
    "titulo": "",
