@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.39.1",
+   "data": "2026-12-26",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "a cor escolhida para um vídeo agora vale só para ele. Vários vídeos com a mesma folha podem ser editados ao mesmo tempo, cada um com as suas cores, e um vídeo novo sempre começa com as cores da folha."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.39.1/VIA_EDIT_codigo_1.39.1.zip",
+    "sha256": "9afc66bd7e74b6dd3f28c5fd722010a0cc013865e97369a5afdda34b914041bf",
+    "tamanho": 9765885
+   }
+  },
+  {
    "versao": "1.39.0",
    "data": "2026-12-26",
    "titulo": "",
