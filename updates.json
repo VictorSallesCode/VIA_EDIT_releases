@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.38.1",
+   "data": "2026-12-26",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "na Fábrica, usar a sua folha de poses junto com fotos reais não derruba mais o vídeo; e, se a conferência das imagens reprovar todas as tentativas, o app entrega a melhor com um aviso, em vez de perder o vídeo."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.38.1/VIA_EDIT_codigo_1.38.1.zip",
+    "sha256": "0dbcdbf7c1ac3fd2b09402d715c2ae24d3fcf50f5ea21d09cac6558dbab8f65f",
+    "tamanho": 9681911
+   }
+  },
+  {
    "versao": "1.37.0",
    "data": "2026-12-25",
    "titulo": "",
