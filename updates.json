@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.39.0",
+   "data": "2026-12-26",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "os fundos das folhas ganharam borda, ornamento, luz e partículas; \"eu não acho\" toca o som de negativo e a letra que bate na tela toca uma explosão. Também corrigimos a letra que saía minúscula em tela cheia, o frasco que não aparecia ao refazer e o título que saía sem enfeites."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.39.0/VIA_EDIT_codigo_1.39.0.zip",
+    "sha256": "211006c34383e37dc84103429ebe50b3a47a865a601a8bbefcf43fed24a54892",
+    "tamanho": 9765487
+   }
+  },
+  {
    "versao": "1.38.2",
    "data": "2026-12-26",
    "titulo": "",
