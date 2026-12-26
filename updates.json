@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.37.0",
+   "data": "2026-12-25",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "na Fábrica, perfume e produto de marca entram só em foto real (sua biblioteca, Fragrantica e lojas), nunca um frasco inventado; a IA cria os fundos e a ambientação, sem reanalisar nada sozinha; e cada imagem tem um botão para ver o prompt e refazer só ela, ou apagar e escolher entre desenhar em código e criar com a IA."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.37.0/VIA_EDIT_codigo_1.37.0.zip",
+    "sha256": "c24ed7c95800962c79bfb54a01c945a88b740e454bb9053fd4bfa52dc6cf3423",
+    "tamanho": 9674921
+   }
+  },
+  {
    "versao": "1.36.0",
    "data": "2026-12-25",
    "titulo": "",
