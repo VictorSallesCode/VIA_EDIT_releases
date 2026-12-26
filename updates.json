@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.38.2",
+   "data": "2026-12-26",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a tela dividida de comparação ficou com lógica (inspirado × original mostra o que lembra e o que muda; dois concorrentes ficam lado a lado, sem nota inventada), refazer a cena mantém o fundo da folha e não corta as laterais, e o frasco nas animações é sempre a foto real."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.38.2/VIA_EDIT_codigo_1.38.2.zip",
+    "sha256": "d43340bfec8b49d7d477c830386ce60aa89298d2543a77a716b9f9cce0a3c906",
+    "tamanho": 9685877
+   }
+  },
+  {
    "versao": "1.38.1",
    "data": "2026-12-26",
    "titulo": "",
