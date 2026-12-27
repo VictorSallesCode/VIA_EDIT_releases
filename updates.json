@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.40.0",
+   "data": "2026-12-27",
+   "titulo": "",
+   "novidades": [
+    "nas legendas dá para escolher entre a legenda inteira e só as palavras de destaque, com tamanho e posição ajustáveis ao lado do vídeo. A escolha fica no \"Só legendas\" da tela inicial e na aba Edição/Legendas."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.40.0/VIA_EDIT_codigo_1.40.0.zip",
+    "sha256": "39cdedae0ea383c94c95ca43d71d549b12c457bcd828ccb983110790272e5cc0",
+    "tamanho": 9849597
+   }
+  },
+  {
    "versao": "1.39.2",
    "data": "2026-12-27",
    "titulo": "",
