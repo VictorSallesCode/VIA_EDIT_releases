@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.40.2",
+   "data": "2026-12-27",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "as opções do \"Só legendas\" saíram da tela inicial. Elas aparecem numa janelinha quando você escolhe o vídeo e clica em \"Só legendas\"."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.40.2/VIA_EDIT_codigo_1.40.2.zip",
+    "sha256": "d626cdd08e97cbd5a25e087af81249db767da6eefa3260842db71e668810eb6d",
+    "tamanho": 9849838
+   }
+  },
+  {
    "versao": "1.40.0",
    "data": "2026-12-27",
    "titulo": "",
