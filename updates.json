@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.39.2",
+   "data": "2026-12-27",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "todo vídeo em pé editado pelo app agora respeita as margens do Instagram: legendas, animações, imagens e rankings ficam longe do nome, da legenda e dos botões do Reels."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.39.2/VIA_EDIT_codigo_1.39.2.zip",
+    "sha256": "9130332495c635ac6839ea1f802af8c4a109c6ee322ba312e9f1f1eb230171f9",
+    "tamanho": 9846713
+   }
+  },
+  {
    "versao": "1.39.1",
    "data": "2026-12-26",
    "titulo": "",
