@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.48.0",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [
+    "mais oito modelos na Fábrica (Teatro de crochê, Gravura japonesa, Viagem espacial, Luxo dourado, Mapa vivo, Números vivos, Telejornal e Tela de celular), todos com a imagem de verdade recortada e contornada no jeito de cada estilo; no Mapa vivo dá para enviar um mapa real."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.48.0/VIA_EDIT_codigo_1.48.0.zip",
+    "sha256": "95017b509773f67bef1415504e69d0b5f45eef3d58f6916ca3338c53957a028c",
+    "tamanho": 15720237
+   }
+  },
+  {
    "versao": "1.47.0",
    "data": "2026-12-28",
    "titulo": "",
