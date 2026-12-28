@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.45.3",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "no estilo 3D realista, os homens agora usam boina de tecido com a orelha livre, e os dentes ficaram mais discretos, para dentro da boca."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.45.3/VIA_EDIT_codigo_1.45.3.zip",
+    "sha256": "eb72fd12bd0f4d65bf3a7a0768e4e34093682e56e2fb6e360b5df0ad61bbf165",
+    "tamanho": 14059924
+   }
+  },
+  {
    "versao": "1.45.2",
    "data": "2026-12-28",
    "titulo": "",
