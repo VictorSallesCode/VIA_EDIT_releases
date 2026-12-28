@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.49.0",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [
+    "outros oito modelos na Fábrica (Vitral, Papel recortado, Revista, Álbum de recortes, Cartas colecionáveis, Laboratório, Quebra-cabeça e Cartão-postal), sempre com a imagem de verdade contornada no jeito de cada estilo; o Neon e o Raio-x também passaram a usar a imagem de verdade como estrela, e a legenda não some nem aparece duas vezes."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.49.0/VIA_EDIT_codigo_1.49.0.zip",
+    "sha256": "aa89af41a13b4f9b20bf07bafa6b305b4beab2b935befe0087ca2c1ddb457370",
+    "tamanho": 16648129
+   }
+  },
+  {
    "versao": "1.48.0",
    "data": "2026-12-28",
    "titulo": "",
