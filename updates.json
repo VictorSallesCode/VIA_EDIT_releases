@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.45.4",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "no estilo 3D realista, a pessoa agora é um modelo parado e sério, e a câmera mostra de perto o que a fala diz: sabonete com espuma, água, pomada na mesma cor do pote, tira colando no nariz e saindo com os cravos."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.45.4/VIA_EDIT_codigo_1.45.4.zip",
+    "sha256": "d948e8a2f85ada631f38dada9bd9a549a8c6b6bb567ee1a16267d08899db805a",
+    "tamanho": 14022174
+   }
+  },
+  {
    "versao": "1.45.3",
    "data": "2026-12-28",
    "titulo": "",
