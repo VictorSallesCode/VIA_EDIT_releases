@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.55.0",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [
+    "crie a capa do vídeo conversando com a IA: mantenha você igual e troque o fundo, refaça a foto ou peça uma imagem nova, com título, objetos e borda no estilo da folha ou do seu jeito."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.55.0/VIA_EDIT_codigo_1.55.0.zip",
+    "sha256": "5cc122b66065b0ed4c2b5246d0292f624b2e18331fe44f2820fa02574935c489",
+    "tamanho": 17753942
+   }
+  },
+  {
    "versao": "1.52.2",
    "data": "2026-12-28",
    "titulo": "",
