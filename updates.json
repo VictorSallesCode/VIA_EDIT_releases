@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.45.2",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "no estilo 3D realista, a mulher tem cabelo solto natural, os homens usam touca de lã, a boca ganhou dentes, língua e lábios de verdade e se mexe com a fala, e os cravos ficaram menores; nos estilos 3D animado e Tinta 3D, o personagem fica atrás do balcão e o gorro cobre o cabelo todo."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.45.2/VIA_EDIT_codigo_1.45.2.zip",
+    "sha256": "0c1dbbff515b418d7e496153db1cf240ddaf20688ac5d44cdfe277be261ba8bc",
+    "tamanho": 14060205
+   }
+  },
+  {
    "versao": "1.45.0",
    "data": "2026-12-28",
    "titulo": "",
