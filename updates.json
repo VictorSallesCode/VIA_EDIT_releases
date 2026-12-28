@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.44.0",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [
+    "oito estilos de vídeo criados por nós na Fábrica: Azulejo de Portugal, Cordel, Letreiro de feira, Vitrine de papel, Gibi, Anime da manhã, Massinha 3D e Viciante (produto real no centro, legenda em pop e som em cada palavra forte)."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.44.0/VIA_EDIT_codigo_1.44.0.zip",
+    "sha256": "72f10f9f9fa6d28d6e6bf594f3bfa7f5d9f42a4f84a8997158380ae23a1d0ac0",
+    "tamanho": 12458202
+   }
+  },
+  {
    "versao": "1.42.0",
    "data": "2026-12-27",
    "titulo": "",
