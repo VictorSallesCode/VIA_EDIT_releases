@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.46.0",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [
+    "oito estilos novos na Fábrica (Lousa, Raio-x, Neon, Videogame, Dossiê, Desenho de 1930, Cartaz e Aquarela): a imagem real entra recortada e o contorno dela é desenhado do jeito do estilo."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.46.0/VIA_EDIT_codigo_1.46.0.zip",
+    "sha256": "07e48bfdd43c595b8e5a82d140fc6329ad9cb7c0470af2732cf4469b49ecfbd9",
+    "tamanho": 14849280
+   }
+  },
+  {
    "versao": "1.45.4",
    "data": "2026-12-28",
    "titulo": "",
