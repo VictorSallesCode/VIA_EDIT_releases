@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.49.1",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "Lousa, Videogame, Desenho de 1930, Cartaz, Aquarela e Dossiê agora mostram a imagem de verdade como estrela; no Desenho de 1930 a sua foto vira o personagem, com luvas e sapatos dançando."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.49.1/VIA_EDIT_codigo_1.49.1.zip",
+    "sha256": "600e24f619f732f6b229c634fb9b231662d1cfc37342b664becf1517ab93bcc3",
+    "tamanho": 16677025
+   }
+  },
+  {
    "versao": "1.49.0",
    "data": "2026-12-28",
    "titulo": "",
