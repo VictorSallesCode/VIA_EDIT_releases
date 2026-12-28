@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.52.2",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "animação que atravessa um corte longo do vídeo não some mais nem fica com a tela vazia, e arrastar a borda dela até o começo de um trecho não a joga para antes do corte."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.52.2/VIA_EDIT_codigo_1.52.2.zip",
+    "sha256": "0791522e4a78ae563aaf166d8b9f40fcead2b13e522b61267de7adda26a2a876",
+    "tamanho": 17727878
+   }
+  },
+  {
    "versao": "1.52.1",
    "data": "2026-12-28",
    "titulo": "",
