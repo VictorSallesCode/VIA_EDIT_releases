@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.52.0",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "as pessoas desenhadas nos vídeos da Fábrica foram refeitas em todas as folhas: rosto que vira e olha para você, cabelo em mechas, mãos de verdade e roupa numa peça só, com movimento natural entre um gesto e outro."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.52.0/VIA_EDIT_codigo_1.52.0.zip",
+    "sha256": "9feed836afb628dd7b9826e8c7d969490d792350480b02f26772ac4fafc9cf83",
+    "tamanho": 17726702
+   }
+  },
+  {
    "versao": "1.51.1",
    "data": "2026-12-28",
    "titulo": "",
