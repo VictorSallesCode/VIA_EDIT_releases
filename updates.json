@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.50.0",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [
+    "mais oito modelos na Fábrica: Livro pop-up, Anos 70, Bordado, Grafite, Jardim, Circo, Confeitaria e Computador antigo, todos com a sua imagem de verdade como estrela."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "a Fábrica agora mostra só os modelos do VIA EDIT (44) e só as vozes que funcionam: Antônio, Francisca, Thalita, Alex e Dora. Vídeos antigos continuam abrindo com o estilo que tinham."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.50.0/VIA_EDIT_codigo_1.50.0.zip",
+    "sha256": "160754fa471eca64f3a67c97134681fb724f6493c4a9e9dc9978b2d9b75c4426",
+    "tamanho": 17713159
+   }
+  },
+  {
    "versao": "1.49.1",
    "data": "2026-12-28",
    "titulo": "",
