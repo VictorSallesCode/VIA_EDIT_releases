@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.47.0",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [
+    "a legenda Gancho visual agora é o padrão das edições automáticas, e a legenda em Negativo aceita máscara de cor: escolha roxo, verde ou a cor que quiser."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "a legenda em Negativo com máscara de cor agora pode ficar transparente como um vidro colorido, sem perder a cor: é só usar a Translucidez."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.47.0/VIA_EDIT_codigo_1.47.0.zip",
+    "sha256": "7de0b3bbecee795104d932b9bbcf6ff9816ad1041b52e34d1df405e94c4f9793",
+    "tamanho": 14851410
+   }
+  },
+  {
    "versao": "1.46.0",
    "data": "2026-12-28",
    "titulo": "",
