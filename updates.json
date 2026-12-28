@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.55.1",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "no Automático dentro do editor, agora aparecem apenas os 7 tipos de vídeo compatíveis com vídeo já transcrito (removidos React 1, React 2 e Mural 3D, que ficam na aba Efeitos especiais) e as listas de Ranqueando Perfumes, Tier list e Adjetivo e Perfume passam a ser enviadas corretamente."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.55.1/VIA_EDIT_codigo_1.55.1.zip",
+    "sha256": "eab335cf5cf2fd3b8a0fe6be461cc38d84f6f361935ea153d73e3453db8a50b0",
+    "tamanho": 17754211
+   }
+  },
+  {
    "versao": "1.55.0",
    "data": "2026-12-28",
    "titulo": "",
