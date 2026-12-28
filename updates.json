@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.52.1",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "em Edição/Legendas, os botões acima da lista de trechos ficam sempre visíveis enquanto a lista acompanha o vídeo."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.52.1/VIA_EDIT_codigo_1.52.1.zip",
+    "sha256": "beae25739e12d7724f5ffbf1ea92bc9459b5bdfbcdb4f071a9e6c877b474d08c",
+    "tamanho": 17726954
+   }
+  },
+  {
    "versao": "1.52.0",
    "data": "2026-12-28",
    "titulo": "",
