@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.41.0",
+   "data": "2026-12-27",
+   "titulo": "",
+   "novidades": [
+    "a edição automática agora usa os sons como um editor: whoosh nas transições, batida na mudança de assunto, peso nos zooms fortes, foto quando aparece um cenário ou o produto, pop e bolha nas figurinhas, cliques nos textos e uma subida curta no fim do gancho e do vídeo."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.41.0/VIA_EDIT_codigo_1.41.0.zip",
+    "sha256": "8ada92ab15cdd03a37e80990b2204fec53b84c58a492e39f0c3cdf9e801e2629",
+    "tamanho": 10382066
+   }
+  },
+  {
    "versao": "1.40.2",
    "data": "2026-12-27",
    "titulo": "",
