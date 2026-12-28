@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.51.1",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a conversa com a IA na Fábrica ficou bem mais rápida: a resposta aparece enquanto é escrita. Falar em vez de escrever também: o texto vai saindo durante a gravação."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.51.1/VIA_EDIT_codigo_1.51.1.zip",
+    "sha256": "1cdf6b93dc9a52e37ff1af8bb6d2b52c4d857d0962abbdce29116fac66f173cc",
+    "tamanho": 17720985
+   }
+  },
+  {
    "versao": "1.50.0",
    "data": "2026-12-28",
    "titulo": "",
