@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.55.2",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "aba Efeitos especiais → Animações não fica mais em branco ao selecionar uma animação (corrigido erro hfEditedDur) e textos com tamanho ajustado pela IA não ficam mais cortados na borda da tela."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.55.2/VIA_EDIT_codigo_1.55.2.zip",
+    "sha256": "521e59897d7749920fd7dc866e11d5a980551434461e1d348761eeff0af4e373",
+    "tamanho": 17754690
+   }
+  },
+  {
    "versao": "1.55.1",
    "data": "2026-12-28",
    "titulo": "",
