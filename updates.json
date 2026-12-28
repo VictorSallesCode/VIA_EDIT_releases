@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.55.3",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "na Fábrica, a conversa com a IA é apagada depois que vira planejamento ou vídeo; a próxima começa vazia."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.55.3/VIA_EDIT_codigo_1.55.3.zip",
+    "sha256": "90d5325b3b3f92a97e41fa78a1910e116aace0a7648cc4d755ca3477509f8f5d",
+    "tamanho": 17754725
+   }
+  },
+  {
    "versao": "1.55.2",
    "data": "2026-12-28",
    "titulo": "",
