@@ -1,6 +1,25 @@
 {
  "versoes": [
   {
+   "versao": "1.55.4",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [
+    "o app acha e corta os “ééé” que você solta no meio das frases. No automático ele corta sozinho; num vídeo já editado, use “🤐 Tirar ééé” em Edição/Legendas, ouça e escolha.",
+    "na Fábrica, antes de planejar o vídeo você escolhe se ele vai ter um narrador desenhado (já vem marcado “Sim”). Mande uma foto ou um quadro de um vídeo, confira o desenho parecido com a pessoa, peça correções por texto e guarde para os próximos vídeos."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "na Fábrica, braço e mão vistos de perto agora têm anatomia de verdade (unhas, dobras, sombra) em seis poses, com pele seca, creme e gotas que acompanham a pele."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.55.4/VIA_EDIT_codigo_1.55.4.zip",
+    "sha256": "4503b5c5f97ac62f016fa6b4282c38e4cb09b5b82095f91e69ac76b2d7b7f3f5",
+    "tamanho": 17777557
+   }
+  },
+  {
    "versao": "1.55.3",
    "data": "2026-12-28",
    "titulo": "",
