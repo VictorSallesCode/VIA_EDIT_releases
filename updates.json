@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.42.0",
+   "data": "2026-12-27",
+   "titulo": "",
+   "novidades": [
+    "na Fábrica de vídeos dá para pedir o vídeo falando. Clique em “🎤 Pedir falando” (ou envie um áudio pronto, como os do WhatsApp) e o que você disse vira texto no pedido, para você conferir antes de fazer o planejamento."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.42.0/VIA_EDIT_codigo_1.42.0.zip",
+    "sha256": "e7f9c81e4c00c9e1b781bc27be34051a1ae662a96dde13416a74f9b23bf0b88b",
+    "tamanho": 10383734
+   }
+  },
+  {
    "versao": "1.41.0",
    "data": "2026-12-27",
    "titulo": "",
