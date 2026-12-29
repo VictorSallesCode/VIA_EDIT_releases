@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.56.1",
+   "data": "2026-12-29",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "vídeo enviado como Modo aula agora mostra um botão grande \"Criar a aula\" até a aula ser criada; nos outros vídeos essa opção fica discreta."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.56.1/VIA_EDIT_codigo_1.56.1.zip",
+    "sha256": "93627a3b0c00c55dd3352410c5b2b95b77543410de38c50d58321a2c77053a6a",
+    "tamanho": 17873896
+   }
+  },
+  {
    "versao": "1.56.0",
    "data": "2026-12-29",
    "titulo": "",
