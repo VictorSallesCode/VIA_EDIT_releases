@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.55.5",
+   "data": "2026-12-28",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "os cortes não deixam mais a palavra pela metade (“ofus…” de “ofuscada”). O app agora ouve cada corte e conserta o ponto; num vídeo já editado, use “👂 Conferir cortes” em Edição/Legendas."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.55.5/VIA_EDIT_codigo_1.55.5.zip",
+    "sha256": "65fdab8d9e8ce9057e0d0f50efb342ac463941845088305893592d8393919a8d",
+    "tamanho": 17782847
+   }
+  },
+  {
    "versao": "1.55.4",
    "data": "2026-12-28",
    "titulo": "",
