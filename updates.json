@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.56.0",
+   "data": "2026-12-29",
+   "titulo": "",
+   "novidades": [
+    "na conversa com a IA da Fábrica, o botão “🎨 Escolher o estilo” abre todos os estilos, com busca, para você escolher o que quiser."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.56.0/VIA_EDIT_codigo_1.56.0.zip",
+    "sha256": "bf4c9db550ce7d24b5a830d31289ca199aeadab3396e7107ead9761970b1c7ca",
+    "tamanho": 17873836
+   }
+  },
+  {
    "versao": "1.55.6",
    "data": "2026-12-29",
    "titulo": "",
