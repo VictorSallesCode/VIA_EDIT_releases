@@ -1,6 +1,23 @@
 {
  "versoes": [
   {
+   "versao": "1.55.6",
+   "data": "2026-12-29",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "na capa por conversa, a sua foto e o seu fundo ficam iguais e a luz do ambiente mescla as cores escolhidas na edição; o app desenha feixe de luz, partículas, título e a nova moldura de luxo com brilhos. Se você pedir, ela também troca o fundo. A IA também pergunta onde você quer o título.",
+    "as bordas das animações ganharam metal, cromo, vidro e neon com volume e brilho, na cor escolhida em cada vídeo. Vale para animações criadas ou refeitas a partir de agora."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.55.6/VIA_EDIT_codigo_1.55.6.zip",
+    "sha256": "766edab4b3c060a35486ab23d074c7e81b0249fe8f8f9a576f3c46e223d0ba7e",
+    "tamanho": 17872520
+   }
+  },
+  {
    "versao": "1.55.5",
    "data": "2026-12-28",
    "titulo": "",
