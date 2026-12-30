@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.75.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "a Fábrica de vídeos (fluxo novo) ganhou o narrador desenhado, criado pela foto, e mais opções de tempo, até 2 min 30 s. A Fábrica de carrossel ganhou os formatos do Instagram: retrato 4:5, retrato 3:4, quadrado e deitado."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.75.0/VIA_EDIT_codigo_1.75.0.zip",
+    "sha256": "9a41a204d05edc2dd4f09bbfe19e12ec4ded43421913eb457879596d9cf399e7",
+    "tamanho": 73231363
+   }
+  },
+  {
    "versao": "1.74.0",
    "data": "2026-12-30",
    "titulo": "",
