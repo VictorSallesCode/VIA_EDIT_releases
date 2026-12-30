@@ -1,6 +1,25 @@
 {
  "versoes": [
   {
+   "versao": "1.65.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "a Fábrica de vídeos ganhou um fluxo novo em 3 passos (ideia, cenas, vídeo pronto), com 56 estilos numa lista só, 12 deles inéditos, prévia desenhada de cada cena antes de criar e o botão \"Salvar o vídeo\", que pergunta a pasta e mostra onde ficou; o fluxo antigo continua no menu, com a tela completa.",
+    "no roteiro da edição por etapas, cada cena tem o botão \"Mudar o tipo\" (por cima do vídeo, seguir o objeto, tela dividida, React ou tela cheia). \"Outra ideia\" agora mantém o tipo, e o plano não abre mais o vídeo com React."
+   ],
+   "correcoes": [
+    "no roteiro da edição por etapas, a pirâmide e outras cenas aparecem no lugar certo da barra de tempo."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.65.0/VIA_EDIT_codigo_1.65.0.zip",
+    "sha256": "e24b7e13c76a89864c6c1c3d124c827bc161476fc61a540252d12db8053fd67c",
+    "tamanho": 54399033
+   }
+  },
+  {
    "versao": "1.64.1",
    "data": "2026-12-30",
    "titulo": "",
