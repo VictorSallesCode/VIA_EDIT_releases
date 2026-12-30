@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.73.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a música do Videomaker agora é criada por IA no seu computador, com som de instrumentos de verdade (elegante, aconchegante, alegre e moderna). É um item opcional de 5,7 GB: instale na parte Música quando quiser usar. O botão de juntar vários vídeos agora se chama Videomaker."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.73.0/VIA_EDIT_codigo_1.73.0.zip",
+    "sha256": "0e0d37e590c1ce9266e3f4cac163127cec3ddac7f75839a842d1a45e331787d5",
+    "tamanho": 73224602
+   }
+  },
+  {
    "versao": "1.72.1",
    "data": "2026-12-30",
    "titulo": "",
