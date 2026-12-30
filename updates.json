@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.68.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "Fábrica de carrossel. Conte a ideia ou converse com a IA, confira a lista, e o app procura as imagens e monta de 1 a 10 fotos em 11 modelos, com ajuste do recorte e legenda."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.68.0/VIA_EDIT_codigo_1.68.0.zip",
+    "sha256": "76c506d571b7f9f3be2e0c6f4a127095a3429ef6bd31e1df22214a4083b67104",
+    "tamanho": 56284178
+   }
+  },
+  {
    "versao": "1.67.0",
    "data": "2026-12-30",
    "titulo": "",
