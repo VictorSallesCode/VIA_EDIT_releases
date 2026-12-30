@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.71.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "no Videomaker, a IA olha as filmagens, reconhece os cômodos, sugere a ordem e escolhe os melhores pedaços, deixando de fora o que está tremido, borrado ou escuro. Você vê tudo numa faixa colorida e pode trocar antes de juntar."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.71.0/VIA_EDIT_codigo_1.71.0.zip",
+    "sha256": "3f1b41575960dad78d419f285961a0c21653ea40b10cc1833a43295ceaaa4c84",
+    "tamanho": 56306608
+   }
+  },
+  {
    "versao": "1.70.0",
    "data": "2026-12-30",
    "titulo": "",
