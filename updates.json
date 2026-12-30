@@ -1,6 +1,31 @@
 {
  "versoes": [
   {
+   "versao": "1.64.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "os cabelos das pessoas desenhadas da Fábrica agora são feitos de mechas, com ondas e cachos de verdade, e há sete pessoas prontas para figurantes: adultos, jovens e crianças.",
+    "a «Edição por etapas» agora pergunta o corte antes de começar (vídeo inteiro, corte leve, corte completo ou o tempo exato que você quer), o projeto fica travado na lista até a primeira etapa ficar pronta, e um botão novo deixa refazer as etapas de um vídeo já pronto, com a versão anterior guardada."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "a Fábrica de vídeos ganhou motor próprio de vídeo, voz e som, com as mesmas vozes e gravações de instrumentos, e o download para instalar a Fábrica caiu quase pela metade.",
+    "nas pessoas desenhadas da Fábrica, os braços trocam de gesto como os de gente, a manga acompanha, a cabeça vira rápido e a bochecha do lado virado ficou menor.",
+    "na Fábrica, o rosto de mulher ficou mais delicado, a testa, o queixo e a idade seguem a foto enviada, e jovens e crianças têm corpo próprio.",
+    "o narrador desenhado ficou mais parecido com a pessoa: mandíbula e queixo marcados, boca um pouco maior e nariz mais detalhado, com linhas claras.",
+    "na Fábrica de vídeos, as pessoas desenhadas ganharam proporção de corpo real, mãos mais naturais e o traço novo do narrador, agora em todas as folhas em 2D.",
+    "nas pessoas desenhadas da Fábrica, a cabeça agora vira de verdade (nuca, orelha e maxilar no lugar), o careca tem crânio proporcional, homem e mulher têm corpo próprio, o braço dobrado não fica torcido e os sapatos foram redesenhados.",
+    "nas pessoas desenhadas da Fábrica, a cabeça careca ficou com o crânio na proporção certa."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.64.0/VIA_EDIT_codigo_1.64.0.zip",
+    "sha256": "9a21f99997a4268fb1587cebacfdde5681124c6ae7158053a04f39f0328f2853",
+    "tamanho": 43481744
+   }
+  },
+  {
    "versao": "1.62.0",
    "data": "2026-12-30",
    "titulo": "",
