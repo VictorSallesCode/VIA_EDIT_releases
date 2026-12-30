@@ -1,6 +1,25 @@
 {
  "versoes": [
   {
+   "versao": "1.66.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "os ganchos voltaram, agora dentro do roteiro da IA: ouça as opções e escolha como o vídeo começa. O botão Automático saiu do editor; o caminho é a edição por etapas."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "na edição por etapas, cada coisa que aparece nas animações ganha um som curto (pop, clique, sino), a câmera volta a se mexer nas falas e as transições só entram quando muda o assunto ou o ponto de vista.",
+    "na linha do tempo, a barra de volume da música mostra o volume que está valendo no ponto do cursor (ou na bolinha que você arrasta), e mexer nela corrige só aquele ponto."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.66.0/VIA_EDIT_codigo_1.66.0.zip",
+    "sha256": "5c3a0c81bae809b48e482c24e4a787d779c49bd3de8443caf74920e59eedb1aa",
+    "tamanho": 54403561
+   }
+  },
+  {
    "versao": "1.65.0",
    "data": "2026-12-30",
    "titulo": "",
