@@ -1,6 +1,27 @@
 {
  "versoes": [
   {
+   "versao": "1.74.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "na edição por etapas, o roteiro pergunta \"Como o vídeo termina?\" e põe o seu cartão Me siga no fim. A escolha fica guardada para os próximos vídeos."
+   ],
+   "correcoes": [
+    "as animações por cima do vídeo não põem mais a sombra esfumaçada que escurecia o seu rosto. Nos vídeos prontos com as folhas Elegantes, ela sai sozinha quando você abre o projeto.",
+    "o diretor perfumista volta a acertar nomes que só estavam sem acento, com hífen ou com maiúscula fora do lugar (como \"nota de cha\" e \"WuLong-Cha\")."
+   ],
+   "melhorias": [
+    "o vídeo não fecha mais com React; a última cena usa outro formato."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.74.0/VIA_EDIT_codigo_1.74.0.zip",
+    "sha256": "c1aca7e19eb446095dff718040c0d422219760d8b13deee7bf3065ef5b35197e",
+    "tamanho": 73227815
+   }
+  },
+  {
    "versao": "1.73.0",
    "data": "2026-12-30",
    "titulo": "",
