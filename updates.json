@@ -1,6 +1,27 @@
 {
  "versoes": [
   {
+   "versao": "1.80.1",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "na edição por etapas, quando você fala de uma sensação, de um lugar ou de uma ocasião, a IA pode pôr de 1 a 4 vídeos de verdade em tela cheia. Eles aparecem no roteiro, com opções para trocar, buscar outro ou enviar o seu.",
+    "vídeo tremido agora pode ser estabilizado no próprio app (nas etapas, em Câmera & Zoom e no automático), e o plano da IA mostra os movimentos de câmera e as transições para você ver, mudar ou tirar antes de criar."
+   ],
+   "correcoes": [
+    "a animação que acompanha um objeto agora continua acompanhando até o fim quando você aumenta o tempo dela e clica em Renderizar de novo, mesmo com um corte no meio."
+   ],
+   "melhorias": [
+    "no roteiro, cada vídeo de situação tem o botão «Outra opção», que busca vídeos diferentes para a mesma ideia, e a IA só aprova vídeo que dá para entender de cara."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.80.1/VIA_EDIT_codigo_1.80.1.zip",
+    "sha256": "920834c046cbd671fa53e9e7fc9b3029db7fd92b3f9462b5c22b4c220c05679d",
+    "tamanho": 73282099
+   }
+  },
+  {
    "versao": "1.78.0",
    "data": "2026-12-30",
    "titulo": "",
