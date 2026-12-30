@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.69.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "a Edição por etapas agora pergunta primeiro o tipo de vídeo. Em Ranking, Tier list e Adjetivo, a IA acha sozinha as fotos dos perfumes que você fala, mostra tudo para você conferir e o frasco dá um pop na hora em que o nome é dito."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.69.0/VIA_EDIT_codigo_1.69.0.zip",
+    "sha256": "69ceddf4a0c32f645fc1657c634509fd7b2666af0dbe1a525c7d3da8b30b4d65",
+    "tamanho": 56294802
+   }
+  },
+  {
    "versao": "1.68.0",
    "data": "2026-12-30",
    "titulo": "",
