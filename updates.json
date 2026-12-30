@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.72.1",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "no Videomaker dá para escolher a música: o app cria uma no tamanho do vídeo (4 estilos, com outras versões) ou usa uma sua. Ela abaixa sozinha quando alguém fala, e dá para tirar o som da câmera onde ninguém fala."
+   ],
+   "correcoes": [
+    "enquanto um vídeo está sendo criado, os botões do roteiro de outro vídeo (como os de escolher o gancho) voltam a funcionar."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.72.1/VIA_EDIT_codigo_1.72.1.zip",
+    "sha256": "48c174ff034892090554a9db8dd750ef17627f06f0cf905e16d73a2d9684418c",
+    "tamanho": 56314323
+   }
+  },
+  {
    "versao": "1.71.0",
    "data": "2026-12-30",
    "titulo": "",
