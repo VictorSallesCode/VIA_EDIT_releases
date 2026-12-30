@@ -1,6 +1,30 @@
 {
  "versoes": [
   {
+   "versao": "1.62.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "a pirâmide olfativa ganhou 5 modelos (lista descendo do frasco, notas pulando dos dois lados, girando atrás da cabeça, lista embaixo da legenda e pirâmide de três andares atrás de você); o app sorteia um por vez, dá para trocar no roteiro ou no editor, e notas que você diz que o perfume NÃO tem não aparecem mais.",
+    "a «Edição por etapas» ganhou o roteiro: a IA mostra na linha do tempo o que vai fazer em cada momento, você pede outra ideia ou tira o que não gostar, e só depois do seu ok ela desenha.",
+    "botão «Edição por etapas» (confira cortes, texto e legenda numa tela simples e depois escolha estilo, cores e quantidade de animações) e o desenho novo, que explica a fala e segue o objeto na sua mão, agora é o padrão do Automático em todas as folhas.",
+    "No Modo aula, todas as folhas de estilo agora explicam o que você fala com desenhos feitos do zero, a etiqueta acompanha o objeto na sua mão, e a pirâmide de notas, as notas isoladas e as fotos reais entram junto.",
+    "Modo aula com Diretor completo: no mesmo vídeo a IA mistura animação por cima de você, tela dividida, React (você na janelinha reagindo à explicação, a uma foto ou a um vídeo seu) e explicação em tela cheia. Cada cena é conferida e refeita se sair com defeito; títulos embaralhados, cortados e listas grudadas foram corrigidos, também nas aulas já feitas."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "o narrador desenhado da Fábrica ganhou um traço novo, mais realista e parecido com a pessoa: rosto de adulto, cabelo e barba fio a fio, contorno preto e sombras quentes.",
+    "a tela inicial ficou só com Edição por etapas, Fábrica e Manual; dentro das etapas dá para deixar o vídeo inteiro sem cortes, mostrar só as palavras de destaque e escolher ranking, tier list ou YouTube longo.",
+    "quando uma animação sai com defeito, a IA agora conserta aquele desenho (até duas vezes) em vez de começar outro, e uma frase pequena que faltou não faz mais perder a cena inteira."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.62.0/VIA_EDIT_codigo_1.62.0.zip",
+    "sha256": "2bef24cbd0950156b98580d8e4a80bb5a086a6b37d7965b26670669ea748d635",
+    "tamanho": 17955039
+   }
+  },
+  {
    "versao": "1.56.1",
    "data": "2026-12-29",
    "titulo": "",
