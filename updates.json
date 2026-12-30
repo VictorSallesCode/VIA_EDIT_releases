@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.67.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "🎬 Filmmaker, primeira parte. Escolha vários vídeos, clique em Edição por etapas e junte tudo em um vídeo só: você organiza a ordem, marca a primeira, a última e as fixas, escolhe o tempo total e o formato. Filmagem sem fala, sem som, em pé, deitada e em HDR pode entrar junto."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.67.0/VIA_EDIT_codigo_1.67.0.zip",
+    "sha256": "77df1047df4f756e580475e268c5076dae32a28e4060eaa48c1a0a1c6490e185",
+    "tamanho": 54416886
+   }
+  },
+  {
    "versao": "1.66.0",
    "data": "2026-12-30",
    "titulo": "",
