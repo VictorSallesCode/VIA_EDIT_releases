@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.70.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "o modo Videomaker (várias filmagens em um vídeo só) agora aparece na pergunta \"Que vídeo é este?\" da Edição por etapas, mesmo quando você escolhe um vídeo só."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "o roteiro da Edição por etapas mostra as fotos reais que vão entrar em cada cena (frasco, notas e pirâmide). Dá para retocar, trocar ou pôr uma foto sua antes de criar."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.70.0/VIA_EDIT_codigo_1.70.0.zip",
+    "sha256": "f88174520ec2d3641858619fa2547876b687edd7e50e27dc4f813cf8dac22d0e",
+    "tamanho": 56296928
+   }
+  },
+  {
    "versao": "1.69.0",
    "data": "2026-12-30",
    "titulo": "",
