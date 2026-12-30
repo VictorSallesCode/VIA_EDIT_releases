@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.76.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "a Fábrica de vídeos (fluxo novo) agora também cria conversando: a IA pergunta, você responde escrevendo ou falando, e ela preenche tudo sozinha."
+   ],
+   "correcoes": [
+    "na Fábrica de vídeos (fluxo novo), quando uma imagem não pode ser criada, a tela das cenas agora diz o motivo."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.76.0/VIA_EDIT_codigo_1.76.0.zip",
+    "sha256": "591a0f14679d888af525b5a5576e8efead62dae129538ed0af9c46493601649c",
+    "tamanho": 73232298
+   }
+  },
+  {
    "versao": "1.75.0",
    "data": "2026-12-30",
    "titulo": "",
