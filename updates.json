@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.64.1",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "na Fábrica, as pessoas desenhadas olham para a frente quase o tempo todo; quando viram o rosto, é raro e com calma."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.64.1/VIA_EDIT_codigo_1.64.1.zip",
+    "sha256": "561e232dedb85dbcd3a9c93bca0dba56f8681da907994ab3b3eec99f0485822f",
+    "tamanho": 43481999
+   }
+  },
+  {
    "versao": "1.64.0",
    "data": "2026-12-30",
    "titulo": "",
