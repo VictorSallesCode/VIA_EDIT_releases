@@ -1,6 +1,29 @@
 {
  "versoes": [
   {
+   "versao": "1.78.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "a Fábrica de vídeos (fluxo novo) procura fotos reais sozinha, mostra cada imagem para você trocar, refazer ou tirar, e muda fala, estilo, formato, imagens, narrador e legenda do vídeo pronto, também em uma cópia.",
+    "a Fábrica de vídeos (fluxo novo) e a de carrossel fazem vários trabalhos ao mesmo tempo, em abas, e aceitam o pedido falado e as suas imagens já enviadas.",
+    "na Fábrica de carrossel dá para mudar o nome, fazer uma cópia e ver o pedido que a IA usa em cada imagem."
+   ],
+   "correcoes": [
+    "na Fábrica de vídeos, a imagem que você escolhe sempre aparece; antes a IA podia trocar por um desenho quando achava a foto diferente do nome."
+   ],
+   "melhorias": [
+    "editar uma animação ficou mais simples. Na pirâmide olfativa você troca o modelo clicando em um dos cinco cartões, troca a foto de cada nota e pode pedir por escrito (ex.: “traga a toranja vermelha”). Os campos de código saíram da tela.",
+    "quando a IA não consegue criar a foto de tela cheia, o app usa uma foto pronta do Pixabay, com o crédito guardado."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.78.0/VIA_EDIT_codigo_1.78.0.zip",
+    "sha256": "f01074e25a5463927a20a585f9636701ce1606e8ae39e5c879bf3c853ea17525",
+    "tamanho": 73247810
+   }
+  },
+  {
    "versao": "1.76.0",
    "data": "2026-12-30",
    "titulo": "",
