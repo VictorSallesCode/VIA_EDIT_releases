@@ -1,6 +1,26 @@
 {
  "versoes": [
   {
+   "versao": "1.88.0",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [
+    "na conversa da capa dá para pôr uma segunda foto de referência, a do produto, da biblioteca, do computador ou pelo link do Fragrantica. É dela que saem o formato e o nome no rótulo."
+   ],
+   "correcoes": [
+    "a capa criada na conversa agora muda a foto de verdade. Peça, por exemplo, \"eu segurando o frasco na frente do rosto\": a IA cria uma foto nova com a sua de referência, e o app tenta de novo sozinho se ela voltar igual."
+   ],
+   "melhorias": [
+    "título da capa com um estilo novo, Campanha: letra branca forte, brilho na cor da borda e uma chamada pequena em cima. Virou o padrão; os outros estilos continuam."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.88.0/VIA_EDIT_codigo_1.88.0.zip",
+    "sha256": "f609265f31546b9cead09bbd8b36e4ba07349b345fab4b7c7d88f1ee3a7f923a",
+    "tamanho": 77488964
+   }
+  },
+  {
    "versao": "1.87.1",
    "data": "2026-12-31",
    "titulo": "",
