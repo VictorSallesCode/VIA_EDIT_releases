@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.85.2",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "no Carrossel, as ideias do diretor criativo ficam guardadas quando você volta. Dá para ver as que já foram criadas ou pedir 3 novas sem perder as anteriores."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.85.2/VIA_EDIT_codigo_1.85.2.zip",
+    "sha256": "e3ac9235018bef6b5d255f40349d81382a14fbe8ba32f3c703cb70f9be3107f1",
+    "tamanho": 77473792
+   }
+  },
+  {
    "versao": "1.85.1",
    "data": "2026-12-31",
    "titulo": "",
