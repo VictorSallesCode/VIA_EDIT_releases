@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.87.0",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [
+    "a Edição por etapas ganhou a etapa 4, Música: no fim do passo a passo, crie uma música de fundo com IA ou use uma sua, ouça junto com o vídeo e conclua. É opcional."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.87.0/VIA_EDIT_codigo_1.87.0.zip",
+    "sha256": "cdfc2de876c5d21f21557163116249036e0243f60fc5129139ae15707251216e",
+    "tamanho": 77477278
+   }
+  },
+  {
    "versao": "1.86.1",
    "data": "2026-12-31",
    "titulo": "",
