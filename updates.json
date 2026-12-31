@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.86.1",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [
+    "corretor de texto. Palavra escrita errada fica sublinhada nos campos do app; clique nela com o botão direito para ver as sugestões do Windows, além de copiar e colar."
+   ],
+   "correcoes": [
+    "em computador que demorava para ligar, escolher um vídeo em Criar projeto podia não fazer nada; agora ele sempre chega. E o Diagnóstico não mostra mais \"Instalar o que falta\" quando só faltam partes opcionais."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.86.1/VIA_EDIT_codigo_1.86.1.zip",
+    "sha256": "946193907ed26bb7a4d5ac5b873223106b9b2933cdb33ca32b736b5f3e8b2bec",
+    "tamanho": 77476242
+   }
+  },
+  {
    "versao": "1.86.0",
    "data": "2026-12-31",
    "titulo": "",
