@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.86.0",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "o botão Pedir falando agora pode usar um ouvido bem melhor. Toque em “Entender melhor” depois de falar: o app baixa 1,6 GB uma vez só e passa a errar muito menos palavras."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.86.0/VIA_EDIT_codigo_1.86.0.zip",
+    "sha256": "47b93eeb7c19983ea56ba67bd2c18d94dd79dc860e4801e1be4e09b2ede98064",
+    "tamanho": 77475162
+   }
+  },
+  {
    "versao": "1.85.2",
    "data": "2026-12-31",
    "titulo": "",
