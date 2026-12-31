@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.81.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "Fábrica de conteúdo: um botão só, com as abas Vídeo, Carrossel e Roteiro. No Roteiro, você conversa com a IA sobre o vídeo que quer gravar e recebe a fala, o que mostrar e como gravar cada cena, no tempo que você escolher."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.81.0/VIA_EDIT_codigo_1.81.0.zip",
+    "sha256": "1006151d48c44ef666138275f19e1e1f25fb16817f7d132940dd4dcb130ebe0d",
+    "tamanho": 73296780
+   }
+  },
+  {
    "versao": "1.80.1",
    "data": "2026-12-30",
    "titulo": "",
