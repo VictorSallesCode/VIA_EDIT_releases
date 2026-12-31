@@ -1,6 +1,28 @@
 {
  "versoes": [
   {
+   "versao": "1.90.1",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [
+    "em vídeo longo ou pesado, você marca onde o pedaço começa e termina, vendo as imagens, e só esse pedaço vem para o projeto.",
+    "na etapa 2 (estilo) dá para pôr um vídeo seu de React e escolher como ele aparece (você no canto, tela dividida ou telas passando atrás de você), em que momento entra, por quanto tempo e com que som. A IA não cobre esse trecho."
+   ],
+   "correcoes": [
+    "escolher um vídeo grande no Meu React, no mural 3D ou no Modo aula não deixa mais a tela preta. O app lê o vídeo direto do computador, sem carregar tudo na memória."
+   ],
+   "melhorias": [
+    "se a janela do app cair por falta de memória, ela se abre de novo sozinha, sem perder o que já estava salvo.",
+    "o botão do Automático antigo saiu da edição por etapas."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.90.1/VIA_EDIT_codigo_1.90.1.zip",
+    "sha256": "a2c444a610edc3503ad0f6699e75418b4de2638f86e216c31d906adcdf98aa97",
+    "tamanho": 77502717
+   }
+  },
+  {
    "versao": "1.89.1",
    "data": "2026-12-31",
    "titulo": "",
