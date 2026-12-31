@@ -1,6 +1,28 @@
 {
  "versoes": [
   {
+   "versao": "1.84.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "seis estilos novos de vídeo na Fábrica: Memória no frasco, Fábrica por dentro, Replay comentado, Uma linha só, Névoa de luz e Câmera de calor. Correção: com mais de duas imagens enviadas, a IA agora enxerga a descrição de todas e para de desenhar o que você já mandou em foto.",
+    "Fábrica de carrossel com 10 modelos novos (Linha do metrô, Manual de instruções, Duas tintas, Letra gigante, Show de perguntas, Dossiê, Cartas colecionáveis, Gibi, Raio-X e Cartão-postal) e a montagem Adivinhe, que esconde a imagem em sombra e mostra a resposta na foto seguinte."
+   ],
+   "correcoes": [
+    "dá para instalar uma atualização logo depois de outra, sem precisar fechar e abrir o app antes."
+   ],
+   "melhorias": [
+    "os exemplos do carrossel agora são de vários assuntos (comida, treino, saúde, imóvel, pet, viagem, finanças, música), um por modelo. Correção: no arquivo salvo, o título não cobre mais o cabelo da pessoa e o texto comprido encolhe como na tela.",
+    "botões padronizados em todas as telas, em roxo com azul claro. O rosa ficou nas linhas e nas sombras, e as três cores juntas, só no botão de incluir o vídeo."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.84.0/VIA_EDIT_codigo_1.84.0.zip",
+    "sha256": "8d4a402540d4e86d603e3dfd7f3865f0f77b60f6fd9f215808e7273054ef9d64",
+    "tamanho": 77466828
+   }
+  },
+  {
    "versao": "1.83.0",
    "data": "2026-12-30",
    "titulo": "",
