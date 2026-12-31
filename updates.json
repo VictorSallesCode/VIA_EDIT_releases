@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.89.1",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [
+    "quando você citava muitos nomes seguidos, a transcrição podia pular trechos inteiros da fala. Agora o app ouve tudo e volta sozinho no pedaço que ficar sem texto."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.89.1/VIA_EDIT_codigo_1.89.1.zip",
+    "sha256": "f7521b07438ca97faa67ac594a7c48feb16f311964f9d88e5fb856ba3600f728",
+    "tamanho": 77492722
+   }
+  },
+  {
    "versao": "1.89.0",
    "data": "2026-12-31",
    "titulo": "",
