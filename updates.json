@@ -1,6 +1,23 @@
 {
  "versoes": [
   {
+   "versao": "1.83.0",
+   "data": "2026-12-30",
+   "titulo": "",
+   "novidades": [
+    "Carrossel com 14 modelos novos, a sua foto no fundo (nítida na capa e embaçada atrás do conteúdo) e um diretor criativo que inventa visuais e mostra 3 ideias desenhadas para você aprovar.",
+    "o roteiro agora pode ser salvo em PDF, com o visual do VIA_EDIT, e em um arquivo pronto para o teleprompter, só com a fala. O app ganhou contorno furta-cor e detalhes em rosa."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.83.0/VIA_EDIT_codigo_1.83.0.zip",
+    "sha256": "29e07c8b2e638164c1a1d9dc3855ea35d5e46363dd1db4c372e446a31be9136e",
+    "tamanho": 74252700
+   }
+  },
+  {
    "versao": "1.81.0",
    "data": "2026-12-30",
    "titulo": "",
