@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.85.1",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [
+    "na aba Sons, a opção Música agora usa a mesma IA do Videomaker, com som de instrumentos de verdade: descreva o que quer e ela sai do tamanho do vídeo (de 10 s a 10 min). Quem não instalou a Música por IA pode instalar ali mesmo ou usar o gerador simples."
+   ],
+   "correcoes": [],
+   "melhorias": [
+    "quando algo não roda por causa do computador (pouca memória, placa de vídeo fraca, processador antigo ou disco cheio), o app agora diz isso com clareza, mostra a peça e o que fazer. Antes de baixar a Música por IA, ele também avisa se o computador não dá conta."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.85.1/VIA_EDIT_codigo_1.85.1.zip",
+    "sha256": "bc91411f86b173dacd4152ce2c8836acb26ec1157690776f6a2e591765461f41",
+    "tamanho": 77473400
+   }
+  },
+  {
    "versao": "1.84.0",
    "data": "2026-12-30",
    "titulo": "",
