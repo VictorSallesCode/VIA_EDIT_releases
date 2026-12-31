@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.87.1",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [],
+   "correcoes": [],
+   "melhorias": [
+    "a legenda agora fica sempre um pouco abaixo do seu queixo. No fim de cada edição, com as animações prontas, o app confere o lugar dela e, se houver animação ali, a legenda desce. A que você arrastar continua onde você pôs."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.87.1/VIA_EDIT_codigo_1.87.1.zip",
+    "sha256": "b592a0334e6731ec66304cfd4faccb61940934a31af901c563a89551183abdab",
+    "tamanho": 77485458
+   }
+  },
+  {
    "versao": "1.87.0",
    "data": "2026-12-31",
    "titulo": "",
