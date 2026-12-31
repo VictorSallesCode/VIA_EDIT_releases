@@ -1,6 +1,24 @@
 {
  "versoes": [
   {
+   "versao": "1.89.0",
+   "data": "2026-12-31",
+   "titulo": "",
+   "novidades": [
+    "na Fábrica de carrossel, arraste a sua foto de fundo direto na prévia, mude o tamanho, escolha quanto embaçar e se ela ocupa a tela toda ou só metade. O ajuste vale para cada foto, com um botão para repetir nas outras."
+   ],
+   "correcoes": [
+    "o botão \"Refazer as etapas\" não fazia nada em vídeos cortados a seco que já tinham animações prontas. Agora ele abre as opções."
+   ],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.89.0/VIA_EDIT_codigo_1.89.0.zip",
+    "sha256": "d46de4975bcbe7d50361369870921d331b78d10a90060b9ef68855f479833fb8",
+    "tamanho": 77491879
+   }
+  },
+  {
    "versao": "1.88.0",
    "data": "2026-12-31",
    "titulo": "",
