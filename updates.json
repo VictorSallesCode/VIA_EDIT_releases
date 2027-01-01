@@ -1,6 +1,22 @@
 {
  "versoes": [
   {
+   "versao": "1.91.0",
+   "data": "2027-01-01",
+   "titulo": "",
+   "novidades": [
+    "nas etapas, o app acha sozinho os trechos em que a câmera mais balança e estabiliza só eles no nível Forte; eles aparecem no plano, para você tirar ou incluir. O app também mede o computador, avisa antes das tarefas pesadas (com o tempo estimado) e liga uma versão leve nos computadores mais simples."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.91.0/VIA_EDIT_codigo_1.91.0.zip",
+    "sha256": "5d3013217f400a1ffdfc65f986618277003c7798ed1e8933dbd6e027ed9b118e",
+    "tamanho": 77511639
+   }
+  },
+  {
    "versao": "1.90.1",
    "data": "2026-12-31",
    "titulo": "",
