@@ -1,6 +1,26 @@
 {
  "versoes": [
   {
+   "versao": "1.92.0",
+   "data": "2027-01-01",
+   "titulo": "",
+   "novidades": [
+    "a tela cheia das animações agora tem um fundo bonito nas cores que você escolheu: quando a folha não tem um pronto nessas cores, o app cria a imagem na hora e guarda para os próximos vídeos."
+   ],
+   "correcoes": [
+    "ao refazer o vídeo com um estilo da Fábrica, as cores, as letras e as molduras do estilo anterior não se misturam mais com o novo."
+   ],
+   "melhorias": [
+    "o som de brilho das animações ficou raro: só toca em algo marcante ou num grande resultado (no máximo dois por vídeo, contando o sino). Nos outros momentos entram cliques, toques e sons leves, variando."
+   ],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.92.0/VIA_EDIT_codigo_1.92.0.zip",
+    "sha256": "c458a67a8081e37c2d1e7caa76cb1424b9e9eeab65f40e5925a44401c1d36d74",
+    "tamanho": 77518137
+   }
+  },
+  {
    "versao": "1.91.0",
    "data": "2027-01-01",
    "titulo": "",
