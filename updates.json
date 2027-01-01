@@ -1,6 +1,23 @@
 {
  "versoes": [
   {
+   "versao": "1.93.0",
+   "data": "2027-01-01",
+   "titulo": "",
+   "novidades": [
+    "ao exportar o vídeo final, a sua IA escreve o texto do post pronto para copiar, com gancho, um só pedido no fim e hashtags: Instagram, TikTok e Shorts nos vídeos em pé, YouTube nos deitados ou longos. Ela usa o que você fala no vídeo e pesquisa o que está em alta no seu nicho.",
+    "agora dá para juntar até 3 estilos no mesmo vídeo. O primeiro manda nas cores, nas letras e no fundo; os outros entram com as formas, os enfeites e o movimento. Ao refazer as etapas, a escolha começa zerada."
+   ],
+   "correcoes": [],
+   "melhorias": [],
+   "publicado": true,
+   "pacote": {
+    "url": "https://github.com/VictorSallesCode/VIA_EDIT_releases/releases/download/1.93.0/VIA_EDIT_codigo_1.93.0.zip",
+    "sha256": "c5842ed7dd74cdb6a3aef62f9cc70cee0a42b88d071affe0a7341d5855fda7f6",
+    "tamanho": 77528266
+   }
+  },
+  {
    "versao": "1.92.0",
    "data": "2027-01-01",
    "titulo": "",
